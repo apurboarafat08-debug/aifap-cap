@@ -635,7 +635,7 @@ body.cap-page {
 }
 
 .cap-sticker--2 {
-  right: 0;
+  left: 215px;
   top: 295px;
   background: var(--cap-pink);
   transform: rotate(2.5deg);
