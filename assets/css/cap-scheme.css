@@ -733,7 +733,7 @@ body.cap-page {
   background: var(--cap-sun) !important;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  /* justify-content: center; */
 }
 
 .cap-b-valid .cap-big {
