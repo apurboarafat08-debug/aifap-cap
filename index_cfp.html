@@ -1,0 +1,5255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certified Finance Professional (CFP) Scheme | AIFAP</title>
+  <meta name="description"
+    content="Certified Finance Professional (CFP) Certification Scheme (AIFAP/ISO/IEC 17024:2026/CFP) by the American Institute of Finance & Accounting Professional (AIFAP), USA.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Bootstrap 5.3.9 (Latest) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    crossorigin="anonymous">
+
+  <!-- Font Awesome & Swiper -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" crossorigin="anonymous">
+
+  <!-- Neo-Brutal Pop Custom Styles -->
+  <style>
+    /* =========================================================
+   Certified Finance Professional (CFP) Certification Scheme
+   Neo-Brutal Pop Theme · Bootstrap 5.3.9 + Sub-350px Support
+   ========================================================= */
+
+    :root {
+      --cfp-ink: #0D0D1A;
+      --cfp-ink2: #3A3A55;
+      --cfp-mut: #5E5E7A;
+      --cfp-paper: #FFF8EC;
+      --cfp-indigo: #4F2BFF;
+      --cfp-coral: #FF4D5E;
+      --cfp-lime: #C6F432;
+      --cfp-aqua: #22D3EE;
+      --cfp-sun: #FFC93C;
+      --cfp-pink: #FF5FCB;
+      --cfp-mint: #2EE6A6;
+      --cfp-orange: #FF8A3D;
+      --cfp-lavender: #B9A6FF;
+      --cfp-bw: 3px;
+      --cfp-sh: 6px 6px 0 var(--cfp-ink);
+      --cfp-sh-sm: 4px 4px 0 var(--cfp-ink);
+      --cfp-r: 20px;
+      --cfp-nav-h: 76px;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+
+    body.cfp-page {
+      font-family: 'Outfit', system-ui, -apple-system, sans-serif;
+      color: var(--cfp-ink);
+      background: var(--cfp-paper);
+      font-size: clamp(0.9375rem, 0.88rem + 0.25vw, 1.03125rem);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+
+    .cfp-page *,
+    .cfp-page *::before,
+    .cfp-page *::after {
+      box-sizing: border-box;
+    }
+
+    .cfp-page h1,
+    .cfp-page h2,
+    .cfp-page h3,
+    .cfp-page h4,
+    .cfp-page .cfp-num,
+    .cfp-page .cfp-brand,
+    .cfp-page .cfp-btn,
+    .cfp-page .cfp-prime-tile b {
+      font-family: 'Outfit', system-ui, -apple-system, sans-serif;
+      letter-spacing: -0.02em;
+    }
+
+    .cfp-page h1,
+    .cfp-page h2,
+    .cfp-page h3,
+    .cfp-page h4 {
+      font-weight: 700;
+      line-height: 1.14;
+      overflow-wrap: break-word;
+    }
+
+    .cfp-page a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .cfp-page :focus-visible {
+      outline: 3px solid var(--cfp-indigo);
+      outline-offset: 3px;
+    }
+
+    /* Skip link */
+    .cfp-skip {
+      position: fixed;
+      top: 12px;
+      left: 12px;
+      z-index: 2000;
+      padding: 10px 16px;
+      background: var(--cfp-lime);
+      color: var(--cfp-ink);
+      border: var(--cfp-bw) solid var(--cfp-ink);
+      border-radius: 12px;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      box-shadow: var(--cfp-sh-sm);
+    }
+
+    /* Prevent flex/grid blowout on ultra-small displays */
+    .cfp-page .row>*,
+    .cfp-box,
+    .cfp-bento>*,
+    .cfp-flow>*,
+    .cfp-levels>*,
+    .cfp-stairs>*,
+    .cfp-sum>*,
+    .cfp-steps>*,
+    .cfp-prime>* {
+      min-width: 0;
+    }
+
+    /* ---------- Shared Neo-Brutal Pieces ---------- */
+    .cfp-sec {
+      padding: 92px 0;
+      position: relative;
+      scroll-margin-top: calc(var(--cfp-nav-h) + 18px);
+    }
+
+    .cfp-sec:focus {
+      outline: none;
+    }
+
+    .cfp-box {
+      background: #fff;
+      border: var(--cfp-bw) solid var(--cfp-ink);
+      border-radius: var(--cfp-r);
+      box-shadow: var(--cfp-sh);
+    }
+
+    .cfp-lift {
+      position: relative;
+      top: 0;
+      left: 0;
+      /* transition: top 0.18s ease, left 0.18s ease, box-shadow 0.18s ease; */
+      transition: all linear 0.3s;
+    }
+
+    .cfp-lift:hover {
+      transform: translateY(-4px);
+      box-shadow: 9px 9px 0 var(--cfp-ink);
+    }
+
+    .cfp-num {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      flex-wrap: wrap;
+    }
+
+    .cfp-num b {
+      display: grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      border: var(--cfp-bw) solid var(--cfp-ink);
+      border-radius: 13px;
+      background: var(--cfp-c, var(--cfp-sun));
+      font-size: 17px;
+      box-shadow: var(--cfp-sh-sm);
+      flex-shrink: 0;
+    }
+
+    .cfp-title {
+      font-size: clamp(1.9rem, 1.15rem + 3.1vw, 3.6rem);
+      margin: 16px 0;
+    }
+
+    .cfp-title mark {
+      background: var(--cfp-c, var(--cfp-lime));
+      color: inherit;
+      padding: 0 0.18em;
+      border-radius: 10px;
+      box-decoration-break: clone;
+      -webkit-box-decoration-break: clone;
+    }
+
+    .cfp-lede {
+      font-size: clamp(1rem, 0.92rem + 0.45vw, 1.2rem);
+      color: var(--cfp-ink2);
+      max-width: 840px;
+    }
+
+    .cfp-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 13px;
+      border: 2px solid var(--cfp-ink);
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 13px;
+      background: var(--cfp-c, #fff);
+      color: var(--cfp-ink);
+      max-width: 100%;
+      white-space: normal;
+      line-height: 1.3;
+    }
+
+    .cfp-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 13px 22px;
+      border: var(--cfp-bw) solid var(--cfp-ink);
+      border-radius: 14px;
+      font-weight: 700;
+      font-size: 15.5px;
+      background: var(--cfp-c, var(--cfp-lime));
+      color: var(--cfp-ink) !important;
+      box-shadow: var(--cfp-sh-sm);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      cursor: pointer;
+    }
+
+    .cfp-btn--sm {
+      padding: 9px 15px;
+      font-size: 14px;
+      border-radius: 12px;
+    }
+
+    .cfp-btn--white {
+      --cfp-c: #fff;
+    }
+
+    .cfp-btn:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0 var(--cfp-ink);
+    }
+
+    .cfp-btn:active {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0 var(--cfp-ink);
+    }
+
+    .cfp-check {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 10px;
+    }
+
+    .cfp-check li {
+      position: relative;
+      padding-left: 34px;
+    }
+
+    .cfp-check li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 2px;
+      width: 24px;
+      height: 24px;
+      border: 2px solid var(--cfp-ink);
+      border-radius: 8px;
+      background: var(--cfp-c, var(--cfp-lime));
+      color: var(--cfp-ink);
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      font-size: 13px;
+    }
+
+    .cfp-check--x li::before {
+      content: "!";
+      background: var(--cfp-coral);
+      color: #fff;
+    }
+
+    .cfp-check--dark li::before {
+      border-color: var(--cfp-lime);
+    }
+
+    /* ---------- Header & Navbar ---------- */
+    .cfp-header {
+      background: var(--cfp-paper);
+      border-bottom: var(--cfp-bw) solid var(--cfp-ink);
+      z-index: 1030;
+    }
+
+    .cfp-navbar {
+      min-height: var(--cfp-nav-h);
+      padding: 8px 0;
+    }
+
+    .cfp-header__in {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: nowrap;
+    }
+
+    .cfp-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+      flex-shrink: 1;
+    }
+
+    .cfp-brand__badge {
+      display: grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      border: var(--cfp-bw) solid var(--cfp-ink);
+      border-radius: 12px;
+      background: var(--cfp-indigo);
+      color: var(--cfp-lime);
+      font-weight: 800;
+      font-size: 15px;
+      box-shadow: 3px 3px 0 var(--cfp-ink);
+      flex-shrink: 0;
+    }
+
+    .cfp-brand__text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.08;
+      min-width: 0;
+    }
+
+    .cfp-brand__text strong {
+      font-size: 16px;
+      font-weight: 800;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .cfp-brand__text small {
+      font-size: 11px;
+      color: var(--cfp-mut);
+      font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .cfp-menu {
+      display: flex;
+      align-items: center;
+      gap: 3px;
+      flex-wrap: wrap;
+      scroll-target-group: auto;
+    }
+
+    .cfp-menu .nav-link {
+      padding: 7px 11px !important;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 13.5px;
+      color: var(--cfp-ink) !important;
+      border: 2px solid transparent;
+      transition: background-color 0.14s ease, border-color 0.14s ease, transform 0.14s ease;
+      white-space: nowrap;
+    }
+
+    .cfp-menu .nav-link:hover {
+      background: rgba(198, 244, 50, 0.45);
+    }
+
+    .cfp-menu .nav-link:is(.active, [aria-current="true"], :target-current) {
+      background: var(--cfp-lime);
+      border-color: var(--cfp-ink);
+      box-shadow: 2px 2px 0 var(--cfp-ink);
+    }
+
+    .cfp-header__actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .cfp-burger {
+      display: inline-grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      border: var(--cfp-bw) solid var(--cfp-ink);
+      border-radius: 12px;
+      background: var(--cfp-sun);
+      color: var(--cfp-ink);
+      font-size: 18px;
+      box-shadow: 3px 3px 0 var(--cfp-ink);
+      cursor: pointer;
+    }
+
+    .cfp-progress {
+      height: 4px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--cfp-indigo), var(--cfp-pink), var(--cfp-lime));
+      transition: width 0.08s linear;
+    }
+
+    /* Offcanvas Mobile Drawer */
+    .cfp-offcanvas {
+      background: var(--cfp-paper);
+      border-left: var(--cfp-bw) solid var(--cfp-ink) !important;
+      max-width: min(88dvw, 340px);
+    }
+
+    .cfp-offcanvas__head {
+      border-bottom: var(--cfp-bw) solid var(--cfp-ink);
+      background: #fff;
+    }
+
+    .cfp-close-btn {
+      width: 40px;
+      height: 40px;
+      border: 2px solid var(--cfp-ink);
+      border-radius: 11px;
+      background: var(--cfp-coral);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      box-shadow: 2px 2px 0 var(--cfp-ink);
+      cursor: pointer;
+    }
+
+    .cfp-drawer-links {
+      display: grid;
+      gap: 8px;
+    }
+
+    .cfp-drawer-links a {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      background: #fff;
+      border: 2px solid var(--cfp-ink);
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 14.5px;
+      box-shadow: 3px 3px 0 var(--cfp-ink);
+    }
+
+    .cfp-drawer-links a:is(.active, [aria-current="true"]) {
+      background: var(--cfp-lime);
+    }
+
+    .cfp-dnum {
+      display: grid;
+      place-items: center;
+      width: 28px;
+      height: 28px;
+      border: 2px solid var(--cfp-ink);
+      border-radius: 8px;
+      background: var(--cfp-sun);
+      font-family: 'Outfit', sans-serif;
+      font-size: 12.5px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    /* Desktop Floating Side Rail */
+    .cfp-rail {
+      position: fixed;
+      right: 16px;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 950;
+      display: none;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    @media (min-width: 1420px) {
+      .cfp-rail {
+        display: flex;
+      }
+    }
+
+    .cfp-rail a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border: 2px solid var(--cfp-ink);
+      border-radius: 10px;
+      background: #fff;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 12px;
+      box-shadow: 2px 2px 0 var(--cfp-ink);
+      position: relative;
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+
+    .cfp-rail a span {
+      position: absolute;
+      right: 42px;
+      white-space: nowrap;
+      padding: 5px 10px;
+      border: 2px solid var(--cfp-ink);
+      border-radius: 8px;
+      background: var(--cfp-ink);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateX(6px);
+      transition: opacity 0.15s ease, transform 0.15s ease;
+    }
+
+    .cfp-rail a:hover span,
+    .cfp-rail a:focus-visible span {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .cfp-rail a:is(.cfp-on, [aria-current="true"]) {
+      background: var(--cfp-c, var(--cfp-lime));
+      transform: scale(1.1);
+    }
+
+    /* ---------- Hero ---------- */
+    .cfp-hero {
+      position: relative;
+      padding: 64px 0 0;
+      background-color: var(--cfp-paper);
+      background-image: radial-gradient(rgba(13, 13, 26, 0.11) 1.4px, transparent 1.4px);
+      background-size: 22px 22px;
+      border-bottom: var(--cfp-bw) solid var(--cfp-ink);
+    }
+
+    .cfp-hero__ref {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .cfp-hero h1 {
+      font-size: clamp(2.15rem, 1.15rem + 4.4vw, 4.35rem);
+      line-height: 1.02;
+      margin: 18px 0 18px;
+    }
+
+    .cfp-hero h1 .cfp-hl {
+      display: inline-block;
+      background: var(--cfp-sun);
+      border: var(--cfp-bw) solid var(--cfp-ink);
+      border-radius: 16px;
+      padding: 2px 14px 4px;
+      box-shadow: 5px 5px 0 var(--cfp-ink);
+      transform: rotate(-1.5deg);
+    }
+
+    .cfp-hero__lede {
+      font-size: clamp(1rem, 0.9rem + 0.55vw, 1.25rem);
+      color: var(--cfp-ink2);
+      max-width: 650px;
+    }
+
+    .cfp-hero__meta {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--cfp-indigo);
+      margin: 14px 0 24px;
+    }
+
+    .cfp-hero__btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .cfp-hero__art {
+      position: relative;
+      min-height: 390px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .cfp-seal {
+      width: min(285px, 72vw);
+      aspect-ratio: 1;
+      position: relative;
+    }
+
+    .cfp-seal svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .cfp-seal__rot {
+      transform-origin: 110px 110px;
+      animation: cfpSpin 28s linear infinite;
+    }
+
+    @keyframes cfpSpin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    .cfp-seal__core {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      pointer-events: none;
+    }
+
+    .cfp-seal__core b {
+      display: block;
+      font-family: 'Outfit', sans-serif;
+      font-size: clamp(28px, 5vw, 40px);
+      font-weight: 800;
+      line-height: 1;
+      color: #fff;
+    }
+
+    .cfp-seal__core span {
+      display: block;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--cfp-lime);
+      margin-top: 4px;
+    }
+
+    .cfp-stickers {
+      position: static;
+    }
+
+    .cfp-sticker {
+      position: absolute;
+      width: 245px;
+      padding: 15px 17px;
+      z-index: 2;
+    }
+
+    .cfp-sticker--1 {
+      top: 190px;
+      left: 0px;
+      background: var(--cfp-aqua);
+      transform: rotate(-3deg);
+    }
+
+    .cfp-sticker--2 {
+      top: 305px;
+      left: 190px;
+      background: var(--cfp-lime);
+      transform: rotate(2.5deg);
+    }
+
+    .cfp-sticker small {
+      font-weight: 800;
+      text-transform: uppercase;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+    }
+
+    .cfp-sticker__title {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      line-height: 1.14;
+      font-size: 18px;
+      margin: 4px 0;
+    }
+
+    .cfp-sticker p {
+      font-size: 12.5px;
+      line-height: 1.4;
+      margin: 0;
+    }
+
+    /* Marquee */
+    .cfp-marquee {
+      margin-top: 54px;
+      background: var(--cfp-ink);
+      color: var(--cfp-lime);
+      border-top: var(--cfp-bw) solid var(--cfp-ink);
+      overflow: hidden;
+      padding: 13px 0;
+    }
+
+    .cfp-marquee__track {
+      display: flex;
+      width: max-content;
+      animation: cfpMarquee 32s linear infinite;
+    }
+
+    .cfp-marquee__track span {
+      display: inline-flex;
+      align-items: center;
+      gap: 20px;
+      padding: 0 22px;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      font-size: 17px;
+      white-space: nowrap;
+    }
+
+    .cfp-marquee__track span::after {
+      content: "✦";
+      color: var(--cfp-pink);
+    }
+
+    @keyframes cfpMarquee {
+      to {
+        transform: translateX(-50%);
+      }
+    }
+
+    /* ---------- 1. Bento Overview ---------- */
+    .cfp-bento {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 20px;
+    }
+
+    .cfp-bento>* {
+      padding: 26px;
+    }
+
+    .cfp-b-purpose {
+      grid-column: span 7;
+      background: #fff;
+    }
+
+    .cfp-b-scope {
+      grid-column: span 5;
+      background: var(--cfp-aqua);
+    }
+
+    .cfp-b-owner {
+      grid-column: span 4;
+      background: var(--cfp-sun);
+    }
+
+    .cfp-b-valid {
+      grid-column: span 3;
+      background: var(--cfp-indigo);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      /* justify-content: space-between; */
+    }
+
+    .cfp-b-valid p {
+      color: rgba(255, 255, 255, 0.9);
+      margin-bottom: 0;
+    }
+
+    .cfp-b-valid .cfp-big {
+      font-family: 'Outfit', sans-serif;
+      font-size: clamp(46px, 5vw, 66px);
+      font-weight: 800;
+      line-height: 0.95;
+      color: var(--cfp-lime);
+    }
+
+    .cfp-b-valid .cfp-big small {
+      font-size: 24px;
+      margin-left: 4px;
+    }
+
+    .cfp-b-cbc {
+      grid-column: span 5;
+      background: #FFF0F7;
+    }
+
+    .cfp-b-norm {
+      grid-column: span 12;
+      background: var(--cfp-ink);
+      color: #fff;
+    }
+
+    .cfp-b-norm p {
+      color: rgba(255, 255, 255, 0.86);
+    }
+
+    .cfp-ic {
+      display: inline-grid;
+      place-items: center;
+      width: 46px;
+      height: 46px;
+      border: 2px solid var(--cfp-ink);
+      border-radius: 13px;
+      background: var(--cfp-paper);
+      color: var(--cfp-ink);
+      font-size: 19px;
+      margin-bottom: 14px;
+      box-shadow: 3px 3px 0 var(--cfp-ink);
+    }
+
+    .cfp-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .cfp-chips span {
+      padding: 6px 12px;
+      border: 2px solid var(--cfp-ink);
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 12.5px;
+      background: var(--cfp-c, var(--cfp-sun));
+      color: var(--cfp-ink);
+      max-width: 100%;
+      white-space: normal;
+    }
+
+    /* Levels Cards */
+    .cfp-levels {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .cfp-level {
+      padding: 28px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .cfp-level__n {
+      position: absolute;
+      right: 14px;
+      top: -18px;
+      font-family: 'Outfit', sans-serif;
+      font-size: 132px;
+      font-weight: 800;
+      line-height: 1;
+      color: rgba(13, 13, 26, 0.08);
+      pointer-events: none;
+    }
+
+    .cfp-level h3 {
+      font-size: 27px;
+      margin: 0;
+    }
+
+    .cfp-level p {
+      margin: 0;
+    }
+
+    /* ---------- Container-Query Responsive Tables (Reference Tabulations) ---------- */
+    .cfp-table-box {
+      overflow: hidden;
+      padding: 0;
+    }
+
+    .cfp-table-wrap {
+      container-type: inline-size;
+      overflow-x: auto;
+      max-inline-size: 100%;
+    }
+
+    .cfp-table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      margin: 0;
+    }
+
+    .cfp-table thead th {
+      background: var(--cfp-ink);
+      color: #fff;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 15px 18px;
+      border-bottom: var(--cfp-bw) solid var(--cfp-ink);
+      vertical-align: middle;
+    }
+
+    .cfp-table tbody th,
+    .cfp-table tbody td {
+      padding: 15px 18px;
+      border-bottom: 2px solid rgba(13, 13, 26, 0.14);
+      vertical-align: top;
+      font-size: 15px;
+      font-weight: 500;
+      background: #fff;
+    }
+
+    .cfp-table tbody tr:last-child th,
+    .cfp-table tbody tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .cfp-table tbody tr:hover th,
+    .cfp-table tbody tr:hover td {
+      background: #FFFBEF;
+    }
+
+    /* Adaptive stacked cards when the table wrapper is under 520px (e.g. mobile & <350px) */
+    @container (width < 520px) {
+
+      .cfp-table--stack,
+      .cfp-table--stack thead,
+      .cfp-table--stack tbody,
+      .cfp-table--stack tr,
+      .cfp-table--stack th,
+      .cfp-table--stack td {
+        display: block;
+        width: 100%;
+      }
+
+      .cfp-table--stack thead {
+        display: none;
+      }
+
+      .cfp-table--stack tbody tr {
+        border-bottom: var(--cfp-bw) solid var(--cfp-ink);
+        padding: 12px 14px;
+        background: #fff;
+      }
+
+      .cfp-table--stack tbody tr:last-child {
+        border-bottom: 0;
+      }
+
+      .cfp-table--stack tbody th,
+      .cfp-table--stack tbody td {
+        padding: 6px 0;
+        border: 0;
+        background: transparent !important;
+        font-size: 14px;
+        text-align: left;
+      }
+
+      .cfp-table--stack tbody th[scope="row"] {
+        font-family: 'Outfit', sans-serif;
+        font-weight: 700;
+        font-size: 15.5px;
+        padding-bottom: 8px;
+        margin-bottom: 6px;
+        border-bottom: 2px dashed rgba(13, 13, 26, 0.18);
+      }
+
+      .cfp-table--stack tbody td[data-label]::before {
+        content: attr(data-label);
+        display: block;
+        font-family: 'Outfit', sans-serif;
+        font-size: 11px;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--cfp-mut);
+        margin-bottom: 2px;
+      }
+    }
+
+    /* ---------- 2. JTA ---------- */
+    .cfp-jta {
+      background: #fff;
+      border-top: var(--cfp-bw) solid var(--cfp-ink);
+      border-bottom: var(--cfp-bw) solid var(--cfp-ink);
+    }
+
+    .cfp-flow {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin: 34px 0;
+    }
+
+    .cfp-flow__step {
+      padding: 22px;
+      background: var(--cfp-paper);
+    }
+
+    .cfp-flow__n {
+      display: inline-grid;
+      place-items: center;
+      width: 40px;
+      height: 40px;
+      border: 2px solid var(--cfp-ink);
+      border-radius: 11px;
+      background: var(--cfp-c, var(--cfp-sun));
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 16px;
+      margin-bottom: 12px;
+    }
+
+    .cfp-flow__step h3 {
+      font-size: 19px;
+      margin-bottom: 8px;
+    }
+
+    .cfp-flow__step p {
+      font-size: 14.5px;
+      color: var(--cfp-ink2);
+      margin: 0;
+    }
+
+    .cfp-role {
+      padding: 26px;
+    }
+
+    .cfp-role h3 {
+      font-size: 22px;
+    }
+
+    .cfp-dom-tag {
+      display: inline-grid;
+      place-items: center;
+      min-width: 34px;
+      height: 28px;
+      padding: 0 7px;
+      border: 2px solid var(--cfp-ink);
+      border-radius: 8px;
+      background: var(--cfp-c, var(--cfp-sun));
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 12px;
+      margin-right: 8px;
+      flex-shrink: 0;
+    }
+
+    .cfp-jta-table.is-focus-l1 .col-l2 {
+      opacity: 0.35;
+    }
+
+    .cfp-jta-table.is-focus-l2 .col-l1 {
+      opacity: 0.35;
+    }
+
+    .cfp-jta-table.is-focus-l1 .col-l1,
+    .cfp-jta-table.is-focus-l2 .col-l2 {
+      background: #FEFCE8;
+    }
+
+    @container (width < 520px) {
+
+      .cfp-jta-table.is-focus-l1 .col-l2,
+      .cfp-jta-table.is-focus-l2 .col-l1 {
+        display: none;
+      }
+    }
+
+    /* ---------- 3. Framework (PRIME + Stairs + Weights + Donut) ---------- */
+    .cfp-prime {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 14px;
+      margin-top: 28px;
+    }
+
+    .cfp-prime-tile {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+      padding: 18px;
+      text-align: left;
+      background: #fff;
+      border: var(--cfp-bw) solid var(--cfp-ink);
+      border-radius: 16px;
+      box-shadow: var(--cfp-sh-sm);
+      cursor: pointer;
+      transition: transform 0.14s ease, box-shadow 0.14s ease, background-color 0.14s ease;
+    }
+
+    .cfp-prime-tile:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0 var(--cfp-ink);
+      background: var(--cfp-c, var(--cfp-lime));
+    }
+
+    .cfp-prime-tile b {
+      display: grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      border: 2px solid var(--cfp-ink);
+      border-radius: 11px;
+      background: var(--cfp-c, var(--cfp-lime));
+      font-size: 20px;
+      font-weight: 800;
+    }
+
+    .cfp-prime-tile strong {
+      font-size: 15.5px;
+      line-height: 1.2;
+    }
+
+    .cfp-prime-tile small {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--cfp-ink2);
+    }
+
+    .cfp-stairs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      align-items: end;
+    }
+
+    .cfp-stair {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      min-height: var(--cfp-h, 210px);
+    }
+
+    .cfp-stair b {
+      display: inline-grid;
+      place-items: center;
+      width: 38px;
+      height: 38px;
+      border: 2px solid var(--cfp-ink);
+      border-radius: 11px;
+      background: #fff;
+      font-family: 'Outfit', sans-serif;
+      font-size: 18px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .cfp-stair h4 {
+      font-size: 20px;
+      margin: 0;
+    }
+
+    .cfp-stair em {
+      font-style: normal;
+      font-weight: 700;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--cfp-ink2);
+      margin: 4px 0 8px;
+    }
+
+    .cfp-stair p {
+      font-size: 14px;
+      margin: 0;
+    }
+
+    .cfp-stair .cfp-pill {
+      margin-top: 12px;
+      align-self: flex-start;
+    }
+
+    .cfp-weights {
+      padding: 30px;
+    }
+
+    .cfp-toggle {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 5px;
+      border: var(--cfp-bw) solid var(--cfp-ink);
+      border-radius: 14px;
+      background: var(--cfp-paper);
+      max-width: 100%;
+    }
+
+    .cfp-toggle button {
+      border: 2px solid transparent;
+      background: transparent;
+      color: var(--cfp-ink);
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 8px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background-color 0.14s ease, border-color 0.14s ease;
+    }
+
+    .cfp-toggle button[aria-pressed="true"],
+    .cfp-toggle button.cfp-on {
+      background: var(--cfp-ink);
+      color: var(--cfp-lime);
+    }
+
+    .cfp-wbars {
+      display: grid;
+      gap: 14px;
+    }
+
+    .cfp-wbar {
+      display: grid;
+      grid-template-columns: 230px 1fr 56px;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .cfp-wbar__lbl {
+      font-weight: 700;
+      font-size: 14.5px;
+    }
+
+    .cfp-wbar__track {
+      height: 24px;
+      border: 2px solid var(--cfp-ink);
+      border-radius: 999px;
+      background: var(--cfp-paper);
+      overflow: hidden;
+      padding: 2px;
+    }
+
+    .cfp-wbar__fill {
+      height: 100%;
+      border-radius: 999px;
+      background: var(--cfp-c, var(--cfp-lime));
+      border-right: 2px solid var(--cfp-ink);
+      transition: width 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .cfp-wbar__v {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 18px;
+      text-align: right;
+    }
+
+    .cfp-donut {
+      position: relative;
+      width: 100%;
+      max-width: 245px;
+      margin: 0 auto;
+      aspect-ratio: 1;
+    }
+
+    .cfp-donut svg {
+      width: 100%;
+      height: 100%;
+      transform: rotate(-90deg);
+    }
+
+    .cfp-donut circle {
+      fill: none;
+      stroke-width: 22;
+      transition: stroke-dasharray 0.5s ease, stroke-dashoffset 0.5s ease;
+    }
+
+    .cfp-donut__c {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      pointer-events: none;
+    }
+
+    .cfp-donut__c b {
+      display: block;
+      font-family: 'Outfit', sans-serif;
+      font-size: 36px;
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    .cfp-donut__c span {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--cfp-mut);
+    }
+
+    .cfp-ethics-note {
+      padding: 14px 18px;
+      border: 2px dashed var(--cfp-ink);
+      border-radius: 14px;
+      background: #FFF9E6;
+      font-weight: 600;
+      font-size: 14.5px;
+    }
+
+    .cfp-attrs {
+      padding: 26px;
+      margin-top: 22px;
+      background: var(--cfp-sun);
+    }
+
+    /* ---------- 4. Prerequisites ---------- */
+    .cfp-prereq {
+      background: var(--cfp-pink);
+      border-top: var(--cfp-bw) solid var(--cfp-ink);
+      border-bottom: var(--cfp-bw) solid var(--cfp-ink);
+    }
+
+    .cfp-lvhead {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 34px 0 18px;
+    }
+
+    .cfp-lvhead h3 {
+      font-size: clamp(20px, 2.4vw, 27px);
+      margin: 0;
+    }
+
+    .cfp-ticket {
+      display: flex;
+      overflow: hidden;
+      height: 100%;
+      background: #fff;
+    }
+
+    .cfp-ticket__l {
+      width: 78px;
+      flex-shrink: 0;
+      display: grid;
+      place-items: center;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 42px;
+      background: var(--cfp-c, var(--cfp-aqua));
+      border-right: var(--cfp-bw) dashed var(--cfp-ink);
+    }
+
+    .cfp-ticket__r {
+      padding: 18px 20px;
+    }
+
+    .cfp-ticket__r small {
+      display: block;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      font-size: 11.5px;
+      color: var(--cfp-mut);
+      margin-bottom: 4px;
+    }
+
+    .cfp-ticket__r h4 {
+      font-size: 17px;
+      line-height: 1.3;
+      margin-bottom: 10px;
+    }
+
+    .cfp-ticket__r p {
+      font-size: 14px;
+      margin: 0;
+      color: var(--cfp-ink2);
+    }
+
+    .cfp-defs {
+      padding: 22px 26px;
+      margin: 26px 0;
+      background: var(--cfp-paper);
+    }
+
+    .cfp-defs p:last-child {
+      margin-bottom: 0;
+    }
+
+    .cfp-evid {
+      padding: 26px;
+      height: 100%;
+    }
+
+    .cfp-bigstat {
+      padding: 26px;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .cfp-bigstat b {
+      font-family: 'Outfit', sans-serif;
+      font-size: 52px;
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    .cfp-bigstat h4 {
+      font-size: 20px;
+      margin: 12px 0 6px;
+    }
+
+    .cfp-bigstat p {
+      font-size: 14.5px;
+      margin: 0;
+    }
+
+    /* ---------- 5. Assessment Criteria Explorer ---------- */
+    /* Single-row horizontal scrollable tablist per Modern Web Guidance */
+    .cfp-dpick {
+      display: flex;
+      flex-wrap: nowrap;
+      gap: 10px;
+      margin: 30px 0 22px;
+      overflow-x: auto;
+      scroll-snap-type: x proximity;
+      padding-bottom: 6px;
+      scrollbar-width: thin;
+    }
+
+    .cfp-dpick button {
+      position: relative;
+      flex: 0 0 auto;
+      scroll-snap-align: start;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border: var(--cfp-bw) solid var(--cfp-ink);
+      border-radius: 13px;
+      background: #fff;
+      color: var(--cfp-ink);
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      font-size: 14.5px;
+      box-shadow: 3px 3px 0 var(--cfp-ink);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: transform 0.14s ease, background-color 0.14s ease;
+    }
+
+    .cfp-dpick button i {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      border: 2px solid var(--cfp-ink);
+      background: var(--cfp-c, var(--cfp-lime));
+      flex-shrink: 0;
+    }
+
+    .cfp-dpick button[aria-selected="true"],
+    .cfp-dpick button.cfp-on {
+      background: var(--cfp-c, var(--cfp-lime));
+      transform: translate(-2px, -2px);
+      box-shadow: 5px 5px 0 var(--cfp-ink);
+    }
+
+    .cfp-dpick button[aria-selected="true"]::after {
+      content: "";
+      position: absolute;
+      inset: auto 10px -6px;
+      border-bottom: 4px solid var(--cfp-ink);
+      border-radius: 4px;
+    }
+
+    /* Keep padding/margins off tabpanel wrapper itself so hidden="until-found" collapses cleanly */
+    .cfp-dpanel {
+      margin: 0;
+      padding: 0;
+    }
+
+    .cfp-dpanel[hidden] {
+      content-visibility: hidden;
+    }
+
+    .cfp-dpanel__head {
+      padding: 26px;
+      background: var(--cfp-c, var(--cfp-aqua));
+      margin-bottom: 18px;
+    }
+
+    .cfp-dpanel__head--light {
+      color: #fff;
+    }
+
+    .cfp-dpanel__head--light .cfp-dpanel__w span {
+      background: #fff;
+      color: var(--cfp-ink);
+    }
+
+    .cfp-dpanel__head small {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .cfp-dpanel__head h3 {
+      font-size: clamp(22px, 2.8vw, 32px);
+      margin: 4px 0 10px;
+    }
+
+    .cfp-dpanel__w {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .cfp-dpanel__w span {
+      padding: 5px 12px;
+      border: 2px solid var(--cfp-ink);
+      border-radius: 999px;
+      background: #fff;
+      font-weight: 700;
+      font-size: 13px;
+    }
+
+    .cfp-crit {
+      display: grid;
+      gap: 12px;
+    }
+
+    .cfp-crit__row {
+      display: grid;
+      grid-template-columns: 76px 1fr 225px;
+      gap: 16px;
+      align-items: center;
+      padding: 18px 20px;
+    }
+
+    .cfp-crit__code {
+      display: grid;
+      place-items: center;
+      padding: 7px 6px;
+      border: 2px solid var(--cfp-ink);
+      border-radius: 10px;
+      background: var(--cfp-c, var(--cfp-sun));
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 15px;
+    }
+
+    .cfp-crit__txt {
+      font-size: 15px;
+      font-weight: 500;
+    }
+
+    .cfp-crit__items {
+      display: grid;
+      gap: 6px;
+    }
+
+    .cfp-crit__lv {
+      display: grid;
+      grid-template-columns: 34px 1fr 26px;
+      align-items: center;
+      gap: 8px;
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+
+    .cfp-crit__bar {
+      height: 11px;
+      border: 2px solid var(--cfp-ink);
+      border-radius: 999px;
+      background: var(--cfp-paper);
+      overflow: hidden;
+    }
+
+    .cfp-crit__bar i {
+      display: block;
+      height: 100%;
+      background: var(--cfp-aqua);
+    }
+
+    .cfp-crit__lv--2 .cfp-crit__bar i {
+      background: var(--cfp-lime);
+    }
+
+    .cfp-crit__na .cfp-crit__bar i {
+      width: 0 !important;
+    }
+
+    .cfp-crit__na b {
+      color: var(--cfp-mut);
+    }
+
+    .cfp-crit-note {
+      font-size: 13px;
+      color: var(--cfp-mut);
+      margin: 14px 0 0;
+    }
+
+    .cfp-pi {
+      padding: 24px 26px;
+      margin-top: 18px;
+      background: var(--cfp-paper);
+    }
+
+    .cfp-pi h4 {
+      font-size: 19px;
+      margin-bottom: 12px;
+    }
+
+    .cfp-pi .cfp-check {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px 24px;
+    }
+
+    .cfp-sum {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      margin-top: 28px;
+    }
+
+    .cfp-sum__card {
+      padding: 26px;
+      display: grid;
+      grid-template-columns: 1fr repeat(3, auto);
+      align-items: center;
+      gap: 18px;
+    }
+
+    .cfp-sum__card h4 {
+      font-size: 22px;
+      margin: 0;
+    }
+
+    .cfp-sum__card div {
+      text-align: center;
+    }
+
+    .cfp-sum__card b {
+      display: block;
+      font-family: 'Outfit', sans-serif;
+      font-size: 34px;
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    .cfp-sum__card span {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--cfp-ink2);
+    }
+
+    /* ---------- 6. Exam ---------- */
+    .cfp-exam {
+      background: var(--cfp-indigo);
+      color: #fff;
+      border-top: var(--cfp-bw) solid var(--cfp-ink);
+      border-bottom: var(--cfp-bw) solid var(--cfp-ink);
+    }
+
+    .cfp-exam .cfp-lede {
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    .cfp-spec {
+      overflow: hidden;
+      color: var(--cfp-ink);
+    }
+
+    .cfp-mix {
+      padding: 28px;
+      color: var(--cfp-ink);
+      height: 100%;
+    }
+
+    .cfp-mix h3 {
+      font-size: 23px;
+      margin-bottom: 14px;
+    }
+
+    .cfp-mix h4 {
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin: 14px 0 6px;
+    }
+
+    .cfp-stack {
+      display: flex;
+      height: 44px;
+      border: var(--cfp-bw) solid var(--cfp-ink);
+      border-radius: 13px;
+      overflow: hidden;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 13.5px;
+    }
+
+    .cfp-stack span {
+      display: grid;
+      place-items: center;
+      border-right: 2px solid var(--cfp-ink);
+      color: var(--cfp-ink);
+    }
+
+    .cfp-stack span:last-child {
+      border-right: 0;
+    }
+
+    .cfp-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 16px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .cfp-legend span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .cfp-legend i {
+      width: 14px;
+      height: 14px;
+      border: 2px solid var(--cfp-ink);
+      border-radius: 4px;
+    }
+
+    .cfp-pass {
+      padding: 28px;
+      color: var(--cfp-ink);
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .cfp-pass__row {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .cfp-pass__row b {
+      font-family: 'Outfit', sans-serif;
+      font-size: 46px;
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    .cfp-pass__row span {
+      font-weight: 700;
+      font-size: 16px;
+    }
+
+    .cfp-steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      list-style: none;
+      padding: 0;
+      margin: 0 0 28px;
+      counter-reset: cfpstep;
+    }
+
+    .cfp-steps li {
+      counter-increment: cfpstep;
+      padding: 20px;
+      color: var(--cfp-ink);
+      font-size: 14.5px;
+    }
+
+    .cfp-steps li::before {
+      content: "0" counter(cfpstep);
+      display: inline-grid;
+      place-items: center;
+      width: 38px;
+      height: 38px;
+      border: 2px solid var(--cfp-ink);
+      border-radius: 10px;
+      background: var(--cfp-sun);
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 15px;
+      margin-bottom: 12px;
+    }
+
+    .cfp-info {
+      padding: 22px;
+      color: var(--cfp-ink);
+      height: 100%;
+    }
+
+    .cfp-info h4 {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .cfp-info h4 span {
+      display: inline-grid;
+      place-items: center;
+      width: 36px;
+      height: 36px;
+      border: 2px solid var(--cfp-ink);
+      border-radius: 10px;
+      background: var(--cfp-c, var(--cfp-aqua));
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+
+    .cfp-info p {
+      font-size: 14.5px;
+      color: var(--cfp-ink2);
+      margin: 0;
+    }
+
+    .cfp-remote {
+      margin-top: 44px;
+    }
+
+    .cfp-remote__head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .cfp-remote__head h3 {
+      color: #fff;
+      font-size: 28px;
+      margin: 0;
+    }
+
+    .cfp-remote__head p {
+      color: rgba(255, 255, 255, 0.85);
+      margin: 6px 0 0;
+      max-width: 680px;
+    }
+
+    .cfp-rcard {
+      padding: 22px;
+      color: var(--cfp-ink);
+      min-height: 185px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+    }
+
+    .cfp-rcard b {
+      display: inline-grid;
+      place-items: center;
+      width: 40px;
+      height: 40px;
+      border: 2px solid var(--cfp-ink);
+      border-radius: 11px;
+      background: var(--cfp-c, var(--cfp-lime));
+      font-family: 'Outfit', sans-serif;
+      font-size: 16px;
+      margin-bottom: 14px;
+    }
+
+    .cfp-rcard p {
+      font-size: 14.5px;
+      margin: 0;
+    }
+
+    .cfp-swiper--remote .swiper-pagination-bullet {
+      width: 11px;
+      height: 11px;
+      background: rgba(255, 255, 255, 0.45);
+      opacity: 1;
+      border: 2px solid var(--cfp-ink);
+    }
+
+    .cfp-swiper--remote .swiper-pagination-bullet-active {
+      background: var(--cfp-lime);
+      width: 26px;
+      border-radius: 999px;
+    }
+
+    /* ---------- 7. Certification Lifecycle ---------- */
+
+    .cfp-life {
+      position: relative;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 24px;
+      --cfp-p: 0;
+    }
+
+    .cfp-life::before {
+      content: "";
+      position: absolute;
+      left: 26px;
+      top: 26px;
+      bottom: 26px;
+      width: 5px;
+      background: rgba(13, 13, 26, 0.14);
+      border-radius: 4px;
+    }
+
+    .cfp-life::after {
+      content: "";
+      position: absolute;
+      left: 26px;
+      top: 26px;
+      width: 5px;
+      height: calc((100% - 52px) * var(--cfp-p));
+      background: var(--cfp-indigo);
+      border-radius: 4px;
+      transform-origin: top;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+
+    .cfp-lstep {
+      position: relative;
+      padding-left: 78px;
+    }
+
+    .cfp-life__dot {
+      position: absolute;
+      left: 0;
+      top: 4px;
+      width: 56px;
+      height: 56px;
+      border: var(--cfp-bw) solid var(--cfp-ink);
+      border-radius: 16px;
+      background: var(--cfp-c, var(--cfp-lime));
+      display: grid;
+      place-items: center;
+      font-size: 20px;
+      box-shadow: var(--cfp-sh-sm);
+      z-index: 2;
+    }
+
+    .cfp-life__card {
+      padding: 24px 26px;
+    }
+
+    .cfp-life__card h3 {
+      font-size: 22px;
+      margin-bottom: 8px;
+    }
+
+    .cfp-cpdbar {
+      display: inline-block;
+      height: 10px;
+      border: 2px solid var(--cfp-ink);
+      border-radius: 999px;
+      margin-right: 8px;
+      vertical-align: middle;
+    }
+
+    /* ---------- 8. Marks & Status ---------- */
+    .cfp-card {
+      padding: 26px;
+    }
+
+    .cfp-card h3 {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+
+    /* ---------- 9. Code of Conduct ---------- */
+    .cfp-code {
+      background: #fff;
+      border-top: var(--cfp-bw) solid var(--cfp-ink);
+      border-bottom: var(--cfp-bw) solid var(--cfp-ink);
+    }
+
+    .cfp-pcard {
+      padding: 26px;
+      height: 100%;
+      background: var(--cfp-c) !important;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .cfp-pcard__n {
+      display: inline-grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      border: 2px solid var(--cfp-ink);
+      border-radius: 12px;
+      background: #fff;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 16px;
+    }
+
+    .cfp-pcard h3 {
+      font-size: 22px;
+      margin: 0;
+    }
+
+    .cfp-pcard p {
+      font-size: 15px;
+      color: var(--cfp-ink);
+      margin: 0;
+    }
+
+    .cfp-commit {
+      padding: 26px;
+      background: var(--cfp-paper) !important;
+    }
+
+    .cfp-commit h3 {
+      font-size: 22px;
+    }
+
+    /* ---------- 10. Governance & CTA ---------- */
+    .cfp-gov {
+      padding: 26px;
+      background: #fff;
+    }
+
+    .cfp-gov__head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .cfp-gov__head b {
+      font-family: 'Outfit', sans-serif;
+      font-size: 20px;
+      background: var(--cfp-c);
+      border: 2px solid var(--cfp-ink);
+      border-radius: 10px;
+      padding: 3px 10px;
+    }
+
+    .cfp-gov h3 {
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    .cfp-gov p {
+      font-size: 15px;
+      color: var(--cfp-ink2);
+      margin: 0;
+    }
+
+    .cfp-cta {
+      padding: 46px 32px;
+      background: var(--cfp-indigo) !important;
+      color: #fff;
+      text-align: center;
+      box-shadow: 8px 8px 0 var(--cfp-ink);
+    }
+
+    .cfp-cta h2 {
+      font-size: clamp(28px, 4vw, 48px);
+      color: #fff;
+      margin: 0;
+    }
+
+    .cfp-cta p {
+      max-width: 660px;
+      color: rgba(255, 255, 255, 0.92);
+      font-size: 17px;
+    }
+
+    /* ---------- Footer ---------- */
+    .cfp-footer {
+      background: var(--cfp-ink);
+      color: #fff;
+      padding: 34px 0;
+      border-top: var(--cfp-bw) solid var(--cfp-ink);
+    }
+
+    .cfp-footer small {
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    /* ---------- Go To Top Button ---------- */
+    .cfp-top-btn {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 999;
+      width: 48px;
+      height: 48px;
+      border: var(--cfp-bw) solid var(--cfp-ink);
+      border-radius: 50%;
+      background: var(--cfp-lime);
+      color: var(--cfp-ink);
+      font-size: 18px;
+      display: grid;
+      place-items: center;
+      box-shadow: 4px 4px 0 var(--cfp-ink);
+      cursor: pointer;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translateY(12px);
+      transition: opacity 0.2s, visibility 0.2s, transform 0.2s, box-shadow 0.15s;
+    }
+
+    .cfp-top-btn.show {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    .cfp-top-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 5px 5px 0 var(--cfp-ink);
+    }
+
+    /* =========================================================
+   Responsive Breakpoints (Including Displays Under 350px)
+   ========================================================= */
+
+    @media (max-width: 1199.98px) {
+      .cfp-prime {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (max-width: 991.98px) {
+      .cfp-sec {
+        padding: 70px 0;
+      }
+
+      .cfp-bento {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .cfp-b-purpose,
+      .cfp-b-scope,
+      .cfp-b-norm {
+        grid-column: span 2;
+      }
+
+      .cfp-b-owner,
+      .cfp-b-valid {
+        grid-column: span 1;
+      }
+
+      .cfp-b-cbc {
+        grid-column: span 2;
+      }
+
+      .cfp-levels,
+      .cfp-sum {
+        grid-template-columns: 1fr;
+      }
+
+      .cfp-flow,
+      .cfp-steps,
+      .cfp-stairs {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .cfp-stair {
+        min-height: 0;
+      }
+
+      .cfp-hero__art {
+        min-height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+        padding-top: 12px;
+      }
+
+      .cfp-seal {
+        position: relative;
+        right: auto;
+        top: auto;
+        width: min(255px, 68vw);
+      }
+
+      .cfp-stickers {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+        width: 100%;
+      }
+
+      .cfp-sticker {
+        position: relative;
+        left: auto;
+        right: auto;
+        top: auto;
+        width: 100%;
+        transform: none;
+      }
+
+      .cfp-crit__row {
+        grid-template-columns: 64px 1fr;
+      }
+
+      .cfp-crit__items {
+        grid-column: 1 / -1;
+      }
+
+      .cfp-pi .cfp-check {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 575.98px) {
+      .cfp-sec {
+        padding: 54px 0;
+      }
+
+      .cfp-bento {
+        grid-template-columns: 1fr;
+      }
+
+      .cfp-bento>* {
+        grid-column: span 1 !important;
+        padding: 20px;
+      }
+
+      .cfp-prime,
+      .cfp-flow,
+      .cfp-steps,
+      .cfp-stairs,
+      .cfp-stickers {
+        grid-template-columns: 1fr;
+      }
+
+      .cfp-wbar {
+        grid-template-columns: 1fr 52px;
+        gap: 6px 10px;
+      }
+
+      .cfp-wbar__track {
+        grid-column: 1 / -1;
+        grid-row: 2;
+      }
+
+      .cfp-sum__card {
+        grid-template-columns: repeat(3, 1fr);
+        padding: 20px;
+      }
+
+      .cfp-sum__card h4 {
+        grid-column: 1 / -1;
+      }
+
+      .cfp-life::before,
+      .cfp-life::after {
+        left: 21px;
+      }
+
+      .cfp-lstep {
+        padding-left: 60px;
+      }
+
+      .cfp-life__dot {
+        width: 46px;
+        height: 46px;
+        font-size: 17px;
+        border-radius: 13px;
+      }
+
+      .cfp-ticket__l {
+        width: 62px;
+        font-size: 36px;
+      }
+
+      .cfp-weights {
+        padding: 20px;
+      }
+
+      .cfp-cta {
+        padding: 36px 20px;
+      }
+    }
+
+    /* Explicit Sub-350px Viewport Support (280px - 359px) */
+    @media (max-width: 359.98px) {
+      :root {
+        --cfp-bw: 2.5px;
+        --cfp-sh: 3px 3px 0 var(--cfp-ink);
+        --cfp-sh-sm: 2px 2px 0 var(--cfp-ink);
+        --cfp-r: 14px;
+        --cfp-nav-h: 64px;
+      }
+
+      body.cfp-page {
+        font-size: 14.5px;
+        line-height: 1.5;
+      }
+
+      .cfp-header__in {
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+        gap: 6px;
+      }
+
+      .cfp-brand {
+        gap: 8px;
+      }
+
+      .cfp-brand__badge {
+        width: 34px;
+        height: 34px;
+        font-size: 12.5px;
+        border-radius: 10px;
+      }
+
+      .cfp-brand__text strong {
+        font-size: 14px;
+      }
+
+      .cfp-brand__text small {
+        font-size: 10px;
+      }
+
+      .cfp-burger {
+        width: 38px;
+        height: 38px;
+        font-size: 16px;
+        border-radius: 10px;
+      }
+
+      .cfp-sec {
+        padding: 42px 0;
+      }
+
+      .container-xxl {
+        padding-left: 12px;
+        padding-right: 12px;
+      }
+
+      .cfp-hero {
+        padding-top: 40px;
+      }
+
+      .cfp-hero h1 {
+        font-size: clamp(25px, 8.5vw, 33px);
+        line-height: 1.05;
+        margin: 14px 0 12px;
+      }
+
+      .cfp-hero h1 .cfp-hl {
+        transform: none;
+        border-radius: 10px;
+        box-shadow: 3px 3px 0 var(--cfp-ink);
+        padding: 0 6px;
+      }
+
+      .cfp-hero__lede {
+        font-size: 14.5px;
+      }
+
+      .cfp-hero__btns {
+        gap: 8px;
+      }
+
+      .cfp-btn {
+        padding: 10px 14px;
+        font-size: 13.5px;
+        border-radius: 10px;
+        width: 100%;
+        justify-content: center;
+      }
+
+      .cfp-remote__head .cfp-btn {
+        width: auto;
+      }
+
+      .cfp-seal {
+        width: 185px;
+      }
+
+      .cfp-seal__core b {
+        font-size: 26px;
+      }
+
+      .cfp-seal__core span {
+        font-size: 8.5px;
+      }
+
+      .cfp-marquee__track span {
+        font-size: 13.5px;
+        padding: 0 14px;
+        gap: 14px;
+      }
+
+      .cfp-num {
+        font-size: 12px;
+        gap: 8px;
+      }
+
+      .cfp-num b {
+        width: 34px;
+        height: 34px;
+        font-size: 14px;
+        border-radius: 10px;
+      }
+
+      .cfp-title {
+        font-size: clamp(23px, 7.8vw, 29px);
+        margin: 12px 0;
+      }
+
+      .cfp-pill {
+        font-size: 11.5px;
+        padding: 4px 10px;
+      }
+
+      .cfp-bento>*,
+      .cfp-level,
+      .cfp-role,
+      .cfp-weights,
+      .cfp-attrs,
+      .cfp-defs,
+      .cfp-evid,
+      .cfp-bigstat,
+      .cfp-dpanel__head,
+      .cfp-pi,
+      .cfp-mix,
+      .cfp-pass,
+      .cfp-steps li,
+      .cfp-info,
+      .cfp-rcard,
+      .cfp-life__card,
+      .cfp-card,
+      .cfp-pcard,
+      .cfp-commit,
+      .cfp-gov {
+        padding: 15px !important;
+      }
+
+      .cfp-level__n {
+        font-size: 92px;
+        top: -12px;
+      }
+
+      .cfp-level h3,
+      .cfp-card h3,
+      .cfp-life__card h3 {
+        font-size: 19.5px;
+      }
+
+      .cfp-b-valid .cfp-big,
+      .cfp-bigstat b {
+        font-size: 40px;
+      }
+
+      .cfp-toggle {
+        width: 100%;
+      }
+
+      .cfp-toggle button {
+        flex: 1 1 auto;
+        padding: 8px 10px;
+        font-size: 12.5px;
+      }
+
+      .cfp-donut {
+        max-width: 195px;
+      }
+
+      .cfp-donut__c b {
+        font-size: 28px;
+      }
+
+      .cfp-ticket {
+        flex-direction: column;
+      }
+
+      .cfp-ticket__l {
+        width: 100%;
+        height: 44px;
+        font-size: 25px;
+        border-right: 0;
+        border-bottom: var(--cfp-bw) dashed var(--cfp-ink);
+      }
+
+      .cfp-ticket__r {
+        padding: 14px;
+      }
+
+      .cfp-dpick {
+        gap: 7px;
+      }
+
+      .cfp-dpick button {
+        padding: 8px 12px;
+        font-size: 13px;
+        border-radius: 10px;
+      }
+
+      .cfp-crit__row {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 14px !important;
+      }
+
+      .cfp-crit__code {
+        width: fit-content;
+        padding: 4px 10px;
+        font-size: 13.5px;
+      }
+
+      .cfp-sum__card {
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 8px;
+        padding: 14px !important;
+      }
+
+      .cfp-sum__card b {
+        font-size: 24px;
+      }
+
+      .cfp-sum__card span {
+        font-size: 10px;
+      }
+
+      .cfp-stack {
+        height: 36px;
+        font-size: 11.5px;
+      }
+
+      .cfp-pass__row b {
+        font-size: 34px;
+      }
+
+      .cfp-pass__row span {
+        font-size: 14.5px;
+      }
+
+      .cfp-life::before,
+      .cfp-life::after {
+        left: 16px;
+      }
+
+      .cfp-lstep {
+        padding-left: 46px;
+      }
+
+      .cfp-life__dot {
+        width: 36px;
+        height: 36px;
+        font-size: 14px;
+        border-radius: 10px;
+      }
+
+      .cfp-check li {
+        padding-left: 28px;
+        font-size: 13.5px;
+      }
+
+      .cfp-check li::before {
+        width: 20px;
+        height: 20px;
+        font-size: 11px;
+        border-radius: 6px;
+      }
+
+      .cfp-cta {
+        padding: 26px 14px !important;
+        box-shadow: 4px 4px 0 var(--cfp-ink);
+      }
+
+      .cfp-top-btn {
+        width: 40px;
+        height: 40px;
+        right: 12px;
+        bottom: 14px;
+        font-size: 15px;
+      }
+    }
+
+    @media (forced-colors: active) {
+
+      .cfp-menu .nav-link:is(.active, [aria-current="true"], :target-current),
+      .cfp-dpick button[aria-selected="true"] {
+        outline: 2px solid Highlight;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .cfp-seal__rot,
+      .cfp-marquee__track {
+        animation: none;
+      }
+
+      .cfp-lift,
+      .cfp-btn,
+      .cfp-top-btn,
+      .cfp-wbar__fill,
+      .cfp-donut circle {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+
+<body class="cfp-page" tabindex="0">
+
+  <a href="#main-content" class="cfp-skip visually-hidden-focusable">Skip to main content</a>
+
+  <!-- ==================== STICKY SECTION NAVBAR ==================== -->
+  <header class="cfp-header sticky-top">
+    <nav class="navbar navbar-expand-xl cfp-navbar" aria-label="CFP Scheme sections">
+      <div class="container container-xxl cfp-header__in">
+        <a class="cfp-brand" href="#top" aria-label="CFP Scheme Home">
+          <span class="cfp-brand__badge">CFP</span>
+          <span class="cfp-brand__text">
+            <strong>CFP Scheme</strong>
+            <small>ISO/IEC 17024:2026</small>
+          </span>
+        </a>
+
+        <!-- Desktop Section Quick-Travel Links -->
+        <div class="collapse navbar-collapse justify-content-center" id="cfpDesktopNav">
+          <ul class="navbar-nav cfp-menu" id="cfp-nav-links">
+            <li class="nav-item"><a class="nav-link" href="#sec-overview">Overview</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sec-jta">JTA</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sec-framework">Framework</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sec-prerequisites">Prerequisites</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sec-criteria">Criteria</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sec-exam">Exam</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sec-certification">Certification</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sec-marks">Marks</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sec-code">Code</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sec-governance">Governance</a></li>
+          </ul>
+        </div>
+
+        <div class="cfp-header__actions">
+          <a href="#sec-prerequisites" class="cfp-btn cfp-btn--sm d-none d-sm-inline-flex">
+            <span>Check Routes</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+          <button class="cfp-burger d-xl-none" type="button" data-bs-toggle="offcanvas"
+            data-bs-target="#cfpMobileDrawer" aria-controls="cfpMobileDrawer" aria-label="Open section drawer">
+            <i class="fa-solid fa-bars" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+    <div class="cfp-progress" id="cfpProgress" aria-hidden="true"></div>
+  </header>
+
+  <!-- Mobile & Compact-Screen Offcanvas Drawer (Bootstrap 5.3.9) -->
+  <div class="offcanvas offcanvas-end cfp-offcanvas" tabindex="-1" id="cfpMobileDrawer"
+    aria-labelledby="cfpMobileDrawerLabel">
+    <div class="offcanvas-header cfp-offcanvas__head">
+      <div class="d-flex align-items-center gap-2">
+        <span class="cfp-brand__badge">CFP</span>
+        <div>
+          <p class="offcanvas-title fs-6 fw-bold mb-0" id="cfpMobileDrawerLabel">Scheme Sections</p>
+          <small class="text-muted">Quick travel</small>
+        </div>
+      </div>
+      <button type="button" class="cfp-close-btn" data-bs-dismiss="offcanvas" aria-label="Close drawer">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+    </div>
+    <div class="offcanvas-body">
+      <nav class="cfp-drawer-links" aria-label="Compact section quick travel">
+        <a href="#sec-overview" data-bs-dismiss="offcanvas"><span class="cfp-dnum">01</span>Overview</a>
+        <a href="#sec-jta" data-bs-dismiss="offcanvas"><span class="cfp-dnum">02</span>Job &amp; Task Analysis</a>
+        <a href="#sec-framework" data-bs-dismiss="offcanvas"><span class="cfp-dnum">03</span>Framework (PRIME)</a>
+        <a href="#sec-prerequisites" data-bs-dismiss="offcanvas"><span class="cfp-dnum">04</span>Prerequisites</a>
+        <a href="#sec-criteria" data-bs-dismiss="offcanvas"><span class="cfp-dnum">05</span>Assessment Criteria</a>
+        <a href="#sec-exam" data-bs-dismiss="offcanvas"><span class="cfp-dnum">06</span>Exam Specification</a>
+        <a href="#sec-certification" data-bs-dismiss="offcanvas"><span class="cfp-dnum">07</span>Certification &amp;
+          CPD</a>
+        <a href="#sec-marks" data-bs-dismiss="offcanvas"><span class="cfp-dnum">08</span>Suspension &amp; Marks</a>
+        <a href="#sec-code" data-bs-dismiss="offcanvas"><span class="cfp-dnum">09</span>Code of Conduct</a>
+        <a href="#sec-governance" data-bs-dismiss="offcanvas"><span class="cfp-dnum">10</span>Scheme Governance</a>
+      </nav>
+      <div class="mt-3 pt-3 border-top border-2 border-dark">
+        <a href="#sec-criteria" class="cfp-btn w-100" data-bs-dismiss="offcanvas">
+          Explore 25 Criteria <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Desktop Wide-Screen Floating Side Rail -->
+  <nav class="cfp-rail" id="cfpRail" aria-label="Section rail">
+    <a href="#sec-overview" style="--cfp-c:var(--cfp-lime)">01<span>Overview</span></a>
+    <a href="#sec-jta" style="--cfp-c:var(--cfp-aqua)">02<span>JTA</span></a>
+    <a href="#sec-framework" style="--cfp-c:var(--cfp-sun)">03<span>Framework</span></a>
+    <a href="#sec-prerequisites" style="--cfp-c:var(--cfp-pink)">04<span>Prerequisites</span></a>
+    <a href="#sec-criteria" style="--cfp-c:var(--cfp-mint)">05<span>Criteria</span></a>
+    <a href="#sec-exam" style="--cfp-c:var(--cfp-orange)">06<span>Exam</span></a>
+    <a href="#sec-certification" style="--cfp-c:var(--cfp-aqua)">07<span>Certification</span></a>
+    <a href="#sec-marks" style="--cfp-c:var(--cfp-coral);color:#0D0D1A">08<span>Marks</span></a>
+    <a href="#sec-code" style="--cfp-c:var(--cfp-sun)">09<span>Code</span></a>
+    <a href="#sec-governance" style="--cfp-c:var(--cfp-mint)">10<span>Governance</span></a>
+  </nav>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="cfp-hero" id="top">
+    <div class="container container-xxl">
+      <div class="row align-items-center g-4 g-lg-5">
+        <div class="col-lg-7">
+          <div class="cfp-hero__ref cfp-hin">
+            <span class="cfp-pill" style="--cfp-c:var(--cfp-lime)">AIFAP/ISO/IEC 17024:2026/CFP</span>
+            <span class="cfp-pill" style="--cfp-c:var(--cfp-sun)">Edition 3 · March 2026</span>
+          </div>
+
+          <h1 class="cfp-hin">
+            Certified <span class="cfp-hl">Finance</span> Professional
+          </h1>
+
+          <p class="cfp-hero__lede cfp-hin">
+            The Certified Finance Professional (CFP) is a competency-based personnel certification. It certifies what a
+            candidate can do in professional finance roles, funding, planning, protecting and valuing a business and
+            advising its leadership, assessed against defined criteria, independent of any course of study.
+          </p>
+
+          <p class="cfp-hero__meta cfp-hin">
+            <i class="fa-solid fa-building-columns me-2" aria-hidden="true"></i>
+            American Institute of Finance &amp; Accounting Professional (AIFAP), USA
+          </p>
+
+          <div class="cfp-hero__btns cfp-hin">
+            <a href="#sec-overview" class="cfp-btn" style="--cfp-c:var(--cfp-lime)">
+              Read the Scheme <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
+            </a>
+            <a href="#sec-criteria" class="cfp-btn" style="--cfp-c:var(--cfp-sun)">
+              Explore Criteria <i class="fa-solid fa-sliders" aria-hidden="true"></i>
+            </a>
+            <a href="#sec-prerequisites" class="cfp-btn cfp-btn--white">
+              Check Prerequisites
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="cfp-hero__art">
+            <div class="cfp-seal" aria-hidden="true">
+              <svg viewBox="0 0 220 220">
+                <defs>
+                  <path id="cfpSealPath" d="M 110, 110 m -84, 0 a 84,84 0 1,1 168,0 a 84,84 0 1,1 -168,0"></path>
+                </defs>
+                <g class="cfp-seal__rot">
+                  <circle cx="110" cy="110" r="102" fill="#4F2BFF" stroke="#0D0D1A" stroke-width="3"></circle>
+                  <circle cx="110" cy="110" r="68" fill="none" stroke="#C6F432" stroke-width="2" stroke-dasharray="6 6">
+                  </circle>
+                  <text fill="#FFF8EC" font-family="Outfit, sans-serif" font-weight="700" font-size="11.5"
+                    letter-spacing="2.4">
+                    <textPath href="#cfpSealPath">ISO/IEC 17024:2026 • COMPETENCY CERTIFIED • AIFAP USA •</textPath>
+                  </text>
+                </g>
+              </svg>
+              <div class="cfp-seal__core">
+                <div>
+                  <b>CFP</b>
+                  <span>2 Levels · 5 Domains</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="cfp-stickers">
+              <article class="cfp-box cfp-lift cfp-sticker cfp-sticker--1">
+                <small>Level 1</small>
+                <p class="cfp-sticker__title">CFP – Advanced</p>
+                <p>Financial Analyst, FP&amp;A or Treasury Analyst, BU Finance Manager · Applies + Core Leads</p>
+              </article>
+
+              <article class="cfp-box cfp-lift cfp-sticker cfp-sticker--2">
+                <small>Level 2 · Post-Nominal CFP</small>
+                <p class="cfp-sticker__title">CFP – Professional</p>
+                <p>Head of FP&amp;A, Group Treasurer, Corporate Finance Manager, Finance Director · Leads</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scrolling Marquee Ticker -->
+    <div class="cfp-marquee" aria-hidden="true">
+      <div class="cfp-marquee__track">
+        <span>ISO/IEC 17024:2026</span>
+        <span>5 CFP PRIME DOMAINS</span>
+        <span>D1 PLANNING &amp; PERFORMANCE</span>
+        <span>D2 RISK &amp; TREASURY</span>
+        <span>D3 INVESTMENT &amp; CAPITAL</span>
+        <span>D4 MODELING &amp; VALUATION</span>
+        <span>D5 ETHICAL GOVERNANCE &amp; LEADERSHIP</span>
+        <span>100 SCORED ITEMS</span>
+        <span>70% PASSING MARK</span>
+        <span>80% DISTINCTION</span>
+        <span>3-YEAR VALIDITY</span>
+        <span>ISO/IEC 17024:2026</span>
+        <span>5 CFP PRIME DOMAINS</span>
+        <span>D1 PLANNING &amp; PERFORMANCE</span>
+        <span>D2 RISK &amp; TREASURY</span>
+        <span>D3 INVESTMENT &amp; CAPITAL</span>
+        <span>D4 MODELING &amp; VALUATION</span>
+        <span>D5 ETHICAL GOVERNANCE &amp; LEADERSHIP</span>
+        <span>100 SCORED ITEMS</span>
+        <span>70% PASSING MARK</span>
+        <span>80% DISTINCTION</span>
+        <span>3-YEAR VALIDITY</span>
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content" tabindex="-1">
+
+    <!-- ==================== 1. SCHEME OVERVIEW ==================== -->
+    <section class="cfp-sec" id="sec-overview" tabindex="-1">
+      <div class="container container-xxl">
+        <div class="cfp-num cfp-rv" style="--cfp-c:var(--cfp-lime)"><b>01</b>Scheme Overview</div>
+        <h2 class="cfp-title cfp-rv">Independent assurance of <mark style="--cfp-c:var(--cfp-lime)">finance</mark>
+          competence</h2>
+        <p class="cfp-lede cfp-rv">
+          This scheme sets out the competence requirements, prerequisites, assessment criteria and certification rules
+          for the CFP credential. It is designed to meet ISO/IEC 17024:2026, Conformity assessment — General
+          requirements for bodies operating certification of persons.
+        </p>
+
+        <!-- Bento Grid -->
+        <div class="cfp-bento mt-4 mt-md-5 cfp-rvg">
+          <div class="cfp-box cfp-lift cfp-b-purpose">
+            <span class="cfp-ic"><i class="fa-solid fa-bullseye" aria-hidden="true"></i></span>
+            <h3>Purpose</h3>
+            <p class="mb-0">
+              To provide independent, evidence-based assurance to employers, boards, lenders, investors, regulators and
+              the public that a certified person has the competence to perform professional finance work: raising and
+              pricing capital, appraising investments, planning and forecasting, managing cash, liquidity and financial
+              risk, building financial models, valuing businesses and transactions, and advising leadership on financial
+              strategy.
+            </p>
+          </div>
+
+          <div class="cfp-box cfp-lift cfp-b-scope">
+            <span class="cfp-ic"><i class="fa-solid fa-globe" aria-hidden="true"></i></span>
+            <h3>Scope of certification</h3>
+            <p class="mb-0">
+              Persons who work, or are preparing to work, in professional finance roles in any sector or jurisdiction,
+              including corporate finance, financial planning and analysis (FP&amp;A), treasury, financial risk,
+              corporate development and transactions, and business finance leadership, in listed, private, family-owned,
+              public sector and not-for-profit entities, banks and financial institutions, and the advisory firms
+              serving them.
+            </p>
+          </div>
+
+          <div class="cfp-box cfp-lift cfp-b-owner">
+            <span class="cfp-ic"><i class="fa-solid fa-landmark" aria-hidden="true"></i></span>
+            <h3>Scheme owner &amp; certification body</h3>
+            <p class="mb-0">American Institute of Finance &amp; Accounting Professional (AIFAP), USA.</p>
+          </div>
+
+          <div class="cfp-box cfp-lift cfp-b-valid">
+            <span class="cfp-big"><span data-cfp-count="3">3</span><small>yrs</small></span>
+            <h3 class="mt-2">Validity</h3>
+            <p>Certification is valid for three years and is maintained through annual surveillance and recertification
+              (Section 7).</p>
+          </div>
+
+          <div class="cfp-box cfp-lift cfp-b-cbc">
+            <span class="cfp-ic"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></span>
+            <h3>Competence-based, not course-based</h3>
+            <ul class="cfp-check mt-2">
+              <li>Certification is awarded on demonstrated competence only. AIFAP does not require any course of study,
+                and attending any training does not confer an advantage in assessment.</li>
+              <li>AIFAP publishes this scheme and a list of reference sources so candidates know what is assessed. The
+                list is guidance only, not a syllabus.</li>
+              <li>If AIFAP or an affiliate offers preparation activities, including the CFP preparation curriculum, they
+                are run separately from assessment and certification decisions. Personnel who train candidates do not
+                write exam items, sit on standard-setting panels or make certification decisions for those candidates.
+              </li>
+            </ul>
+          </div>
+
+          <div class="cfp-box cfp-b-norm">
+            <div class="row g-3 align-items-center">
+              <div class="col-lg-6">
+                <h3>Normative basis</h3>
+                <p class="mt-2 mb-0">
+                  ISO/IEC 17024:2026 (Edition 3, published March 2026) governs the certification process. It replaces
+                  the 2012 edition and absorbs the vocabulary formerly published separately in ISO/IEC TS 17027, so
+                  terms follow the 2026 edition. Competence content draws on internationally recognized standards and is
+                  mapped to International Accounting Education Standards (IES 2, 3 and 4) for recognition by
+                  professional bodies and regulators worldwide.
+                </p>
+              </div>
+              <div class="col-lg-6">
+                <div class="cfp-chips">
+                  <span style="--cfp-c:var(--cfp-sun)">ISO/IEC 17024:2026 (Ed. 3)</span>
+                  <span style="--cfp-c:var(--cfp-aqua)">IFRS (Instruments, Fair Value, Leases, Impairment)</span>
+                  <span style="--cfp-c:var(--cfp-lime)">IVSC Valuation Standards</span>
+                  <span style="--cfp-c:var(--cfp-pink)">COSO ERM &amp; ISO 31000</span>
+                  <span style="--cfp-c:#fff">COSO Internal Control</span>
+                  <span style="--cfp-c:var(--cfp-mint)">IESBA Code</span>
+                  <span style="--cfp-c:var(--cfp-orange)">OECD Transfer Pricing &amp; Pillar Two</span>
+                  <span style="--cfp-c:var(--cfp-sun)">ISSB IFRS S1 &amp; S2</span>
+                  <span style="--cfp-c:var(--cfp-aqua)">Green &amp; Sustainability-Linked Finance</span>
+                  <span style="--cfp-c:var(--cfp-lime)">IES 2, 3 &amp; 4</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certification Levels Cards + Tabulation -->
+        <div class="mt-5 cfp-rv">
+          <div class="d-flex justify-content-between align-items-end flex-wrap gap-2 mb-3">
+            <h3 class="fs-2 mb-0">Certification levels</h3>
+            <span class="cfp-pill" style="--cfp-c:var(--cfp-sun)">2 progressive tiers</span>
+          </div>
+
+          <div class="cfp-levels">
+            <article class="cfp-box cfp-lift cfp-level" style="background:var(--cfp-aqua)">
+              <span class="cfp-level__n" aria-hidden="true">1</span>
+              <span class="cfp-pill">Level 1</span>
+              <h3>CFP – Advanced</h3>
+              <p>
+                <strong>Role certified:</strong> Financial Analyst, Senior Financial Analyst, FP&amp;A or Treasury
+                Analyst, or Finance Manager of a business unit who plans, models, appraises and controls financial
+                resources for defined decisions.
+              </p>
+              <span class="cfp-pill">Level 2 – Applies, with Level 3 in core modeling, planning and appraisal
+                tasks</span>
+            </article>
+
+            <article class="cfp-box cfp-lift cfp-level" style="background:var(--cfp-lime)">
+              <span class="cfp-level__n" aria-hidden="true">2</span>
+              <span class="cfp-pill">Level 2 · Post-nominal CFP</span>
+              <h3>CFP – Professional</h3>
+              <p>
+                <strong>Role certified:</strong> Head of FP&amp;A, Group Treasurer, Corporate Finance or Corporate
+                Development Manager, Finance Director or Head of Finance accountable for financial strategy, capital
+                allocation, treasury, transactions and board advice.
+              </p>
+              <span class="cfp-pill">Level 3 – Leads</span>
+            </article>
+          </div>
+
+          <div class="cfp-box cfp-table-box mt-4">
+            <div class="cfp-table-wrap" tabindex="0" role="region" aria-labelledby="cfp-levels-cap">
+              <table class="table cfp-table cfp-table--stack mb-0">
+                <caption id="cfp-levels-cap" class="visually-hidden">CFP certification levels, designations, roles
+                  certified, and proficiency certified</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Level</th>
+                    <th scope="col">Designation</th>
+                    <th scope="col">Role certified</th>
+                    <th scope="col">Proficiency certified</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row"><span class="cfp-pill" style="--cfp-c:var(--cfp-aqua)">Level 1</span></th>
+                    <td data-label="Designation"><strong>CFP – Advanced</strong></td>
+                    <td data-label="Role certified">Financial Analyst, Senior Financial Analyst, FP&amp;A or Treasury
+                      Analyst, or Finance Manager of a business unit who plans, models, appraises and controls financial
+                      resources for defined decisions</td>
+                    <td data-label="Proficiency certified">Level 2 – Applies, with Level 3 in core modeling, planning
+                      and appraisal tasks</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><span class="cfp-pill" style="--cfp-c:var(--cfp-lime)">Level 2</span></th>
+                    <td data-label="Designation"><strong>CFP – Professional (post-nominal CFP)</strong></td>
+                    <td data-label="Role certified">Head of FP&amp;A, Group Treasurer, Corporate Finance or Corporate
+                      Development Manager, Finance Director or Head of Finance accountable for financial strategy,
+                      capital allocation, treasury, transactions and board advice</td>
+                    <td data-label="Proficiency certified">Level 3 – Leads</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. JOB AND TASK ANALYSIS ==================== -->
+    <section class="cfp-sec cfp-jta" id="sec-jta" tabindex="-1">
+      <div class="container container-xxl">
+        <div class="cfp-num cfp-rv" style="--cfp-c:var(--cfp-aqua)"><b>02</b>Job and Task Analysis</div>
+        <h2 class="cfp-title cfp-rv">Built from <mark style="--cfp-c:var(--cfp-aqua)">real finance</mark> roles</h2>
+        <p class="cfp-lede cfp-rv">
+          The competence requirements come from a job and task analysis (JTA) of professional finance roles, grounding
+          every domain weight in validated practice.
+        </p>
+
+        <!-- 4-Step JTA Flow -->
+        <div class="cfp-flow cfp-rvg">
+          <div class="cfp-box cfp-flow__step" style="--cfp-c:var(--cfp-sun)">
+            <span class="cfp-flow__n">01</span>
+            <h3>Expert Panel</h3>
+            <p>Practicing finance directors, treasurers, FP&amp;A leaders, corporate finance and transaction advisers,
+              risk managers and finance educators from at least four regions draft the initial task list.</p>
+          </div>
+          <div class="cfp-box cfp-flow__step" style="--cfp-c:var(--cfp-aqua)">
+            <span class="cfp-flow__n">02</span>
+            <h3>Validation Survey</h3>
+            <p>Role holders rate each task for importance and frequency across sectors and jurisdictions.</p>
+          </div>
+          <div class="cfp-box cfp-flow__step" style="--cfp-c:var(--cfp-lime)">
+            <span class="cfp-flow__n">03</span>
+            <h3>Domain Weights</h3>
+            <p>The domain weights in Section 3 follow directly from those validated importance and frequency ratings.
+            </p>
+          </div>
+          <div class="cfp-box cfp-flow__step" style="--cfp-c:var(--cfp-pink)">
+            <span class="cfp-flow__n">04</span>
+            <h3>5-Year Cycle</h3>
+            <p>Repeated at least every five years, or sooner if standards, market conditions, regulation or automation
+              materially change the role.</p>
+          </div>
+        </div>
+
+        <!-- Role Descriptions -->
+        <div class="row g-4 mb-5 cfp-rvg">
+          <div class="col-md-6">
+            <div class="cfp-box cfp-role h-100" style="background:#EEFDFB">
+              <span class="cfp-pill mb-3" style="--cfp-c:var(--cfp-aqua)">Role description — Level 1</span>
+              <h3>CFP – Advanced</h3>
+              <p class="mt-2 mb-0">
+                Evaluates financing options and the cost of capital, appraises investments, prepares financial plans,
+                budgets and forecasts, controls cash and liquidity, measures market and credit risk within an enterprise
+                risk framework, and builds integrated financial models and DCF valuations for defined decisions, under
+                the review of a senior finance leader.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="cfp-box cfp-role h-100" style="background:#F7FEE7">
+              <span class="cfp-pill mb-3" style="--cfp-c:var(--cfp-lime)">Role description — Level 2</span>
+              <h3>CFP – Professional</h3>
+              <p class="mt-2 mb-0">
+                Is accountable for the organization's financial strategy and the quality of its financial decisions.
+                Sets financial policy and allocates capital, leads integrated planning and commercial finance, sets
+                group treasury, funding and hedging strategy, leads stress testing and crisis response, evaluates
+                acquisitions, deal structures and cross-border investments, integrates governance, ethics and
+                sustainability into decisions, leads the finance function and advises the board and investors.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Task Domains Tabulation -->
+        <div class="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-3 cfp-rv">
+          <div>
+            <h3 class="fs-2 mb-1">Task domains</h3>
+            <p class="text-muted mb-0">Focus on a single certification tier or compare both side by side.</p>
+          </div>
+          <div class="cfp-toggle" role="group" aria-label="Filter task domains table by level">
+            <button type="button" class="cfp-on" aria-pressed="true" data-jta-filter="all">All Levels</button>
+            <button type="button" aria-pressed="false" data-jta-filter="l1">Advanced (L-1)</button>
+            <button type="button" aria-pressed="false" data-jta-filter="l2">Professional (L-2)</button>
+          </div>
+        </div>
+
+        <div class="cfp-box cfp-table-box cfp-rv">
+          <div class="cfp-table-wrap" tabindex="0" role="region" aria-labelledby="cfp-jta-cap">
+            <table class="table cfp-table cfp-table--stack cfp-jta-table mb-0" id="cfpJtaTable">
+              <caption id="cfp-jta-cap" class="visually-hidden">CFP Task domains, representative tasks, and proficiency
+                levels for Advanced and Professional</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Domain</th>
+                  <th scope="col">Representative tasks</th>
+                  <th scope="col" class="col-l1">Advanced (Level-1)</th>
+                  <th scope="col" class="col-l2">Professional (Level-2)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row"><span class="cfp-dom-tag" style="--cfp-c:#ff8ad8">D1</span> Planning and Performance
+                  </th>
+                  <td data-label="Representative tasks">Prepare financial plans, budgets and forecasts; run advanced
+                    budgeting techniques; analyze profitability, pricing and cost; design performance measures; partner
+                    with the business</td>
+                  <td data-label="Advanced (Level-1)" class="col-l1"><span class="cfp-pill"
+                      style="--cfp-c:var(--cfp-sun)">Applies, leads core planning and budgeting</span></td>
+                  <td data-label="Professional (Level-2)" class="col-l2"><span class="cfp-pill"
+                      style="--cfp-c:var(--cfp-lime)">Leads</span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="cfp-dom-tag" style="--cfp-c:var(--cfp-aqua)">D2</span> Risk and Treasury
+                  </th>
+                  <td data-label="Representative tasks">Forecast and control cash and working capital; manage liquidity
+                    and funding; measure and hedge market risk; manage credit risk; detect distress; stress-test and
+                    lead crisis response</td>
+                  <td data-label="Advanced (Level-1)" class="col-l1"><span class="cfp-pill"
+                      style="--cfp-c:#E6FBFF">Applies</span></td>
+                  <td data-label="Professional (Level-2)" class="col-l2"><span class="cfp-pill"
+                      style="--cfp-c:var(--cfp-lime)">Leads</span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="cfp-dom-tag" style="--cfp-c:var(--cfp-sun)">D3</span> Investment and
+                    Capital</th>
+                  <td data-label="Representative tasks">Evaluate sources of finance; estimate the cost of capital;
+                    appraise and rank investments; set financial strategy and policy; allocate capital; lead
+                    restructuring and turnaround</td>
+                  <td data-label="Advanced (Level-1)" class="col-l1"><span class="cfp-pill"
+                      style="--cfp-c:var(--cfp-sun)">Applies, leads core appraisal</span></td>
+                  <td data-label="Professional (Level-2)" class="col-l2"><span class="cfp-pill"
+                      style="--cfp-c:var(--cfp-lime)">Leads</span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="cfp-dom-tag" style="--cfp-c:var(--cfp-mint)">D4</span> Modeling and
+                    Valuation</th>
+                  <td data-label="Representative tasks">Build driver-based and three-statement models; run scenarios and
+                    sensitivities; value businesses; perform financial due diligence; structure transactions; appraise
+                    cross-border investment</td>
+                  <td data-label="Advanced (Level-1)" class="col-l1"><span class="cfp-pill"
+                      style="--cfp-c:var(--cfp-sun)">Applies, leads core modeling</span></td>
+                  <td data-label="Professional (Level-2)" class="col-l2"><span class="cfp-pill"
+                      style="--cfp-c:var(--cfp-lime)">Leads</span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="cfp-dom-tag" style="--cfp-c:var(--cfp-lavender)">D5</span> Ethical
+                    Governance and Leadership</th>
+                  <td data-label="Representative tasks">Apply enterprise risk management; resolve ethical threats and
+                    escalate; govern financial decisions; integrate sustainability; transform the finance function;
+                    advise boards and investors</td>
+                  <td data-label="Advanced (Level-1)" class="col-l1"><span class="cfp-pill"
+                      style="--cfp-c:var(--cfp-mint)">Applies throughout</span></td>
+                  <td data-label="Professional (Level-2)" class="col-l2"><span class="cfp-pill"
+                      style="--cfp-c:var(--cfp-lime)">Leads</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. COMPETENCE FRAMEWORK ==================== -->
+    <section class="cfp-sec" id="sec-framework" tabindex="-1">
+      <div class="container container-xxl">
+        <div class="cfp-num cfp-rv" style="--cfp-c:var(--cfp-sun)"><b>03</b>Competence Framework</div>
+        <h2 class="cfp-title cfp-rv">The CFP <mark style="--cfp-c:var(--cfp-sun)">PRIME</mark> model</h2>
+        <p class="cfp-lede cfp-rv">
+          Competence is defined, as in ISO/IEC 17024, as the demonstrated ability to apply knowledge and skills to
+          achieve intended results. The framework is the CFP PRIME model: five domains that describe a professional who
+          can fund, plan, protect and value a business, then use those abilities to set financial strategy and advise
+          boards. Ethical Governance and Leadership is assessed as a domain in its own right and ethical judgment is
+          also embedded in the other four.
+        </p>
+
+        <!-- Interactive CFP PRIME Pillar Selector -->
+        <div class="cfp-prime cfp-rvg" aria-label="CFP PRIME domain quick links">
+          <button type="button" class="cfp-prime-tile" data-jump-dom="d1" style="--cfp-c:#ff8ad8">
+            <b>P</b>
+            <strong>Planning &amp; Performance</strong>
+            <small>D1 · 20% L-1 · 18% L-2 →</small>
+          </button>
+          <button type="button" class="cfp-prime-tile" data-jump-dom="d2" style="--cfp-c:var(--cfp-aqua)">
+            <b>R</b>
+            <strong>Risk &amp; Treasury</strong>
+            <small>D2 · 25% L-1 · 20% L-2 →</small>
+          </button>
+          <button type="button" class="cfp-prime-tile" data-jump-dom="d3" style="--cfp-c:var(--cfp-sun)">
+            <b>I</b>
+            <strong>Investment &amp; Capital</strong>
+            <small>D3 · 20% L-1 · 20% L-2 →</small>
+          </button>
+          <button type="button" class="cfp-prime-tile" data-jump-dom="d4" style="--cfp-c:var(--cfp-mint)">
+            <b>M</b>
+            <strong>Modeling &amp; Valuation</strong>
+            <small>D4 · 22% L-1 · 20% L-2 →</small>
+          </button>
+          <button type="button" class="cfp-prime-tile" data-jump-dom="d5" style="--cfp-c:var(--cfp-lavender)">
+            <b>E</b>
+            <strong>Ethical Governance &amp; Leadership</strong>
+            <small>D5 · 13% L-1 · 22% L-2 →</small>
+          </button>
+        </div>
+
+        <!-- Proficiency Scale Stair-Steps -->
+        <h3 class="mt-5 mb-3 fs-2 cfp-rv">Proficiency scale</h3>
+        <div class="cfp-stairs cfp-rv">
+          <div class="cfp-box cfp-stair" style="--cfp-h:190px;background:#E6FBFF">
+            <b>1</b>
+            <h4>1 – Aware</h4>
+            <em>Knows</em>
+            <p>Recognize concepts, terms, techniques and the relevant standards</p>
+          </div>
+          <div class="cfp-box cfp-stair" style="--cfp-h:235px;background:var(--cfp-aqua)">
+            <b>2</b>
+            <h4>2 – Applies</h4>
+            <em>Performs</em>
+            <p>Apply a finance technique or build a model correctly for a defined problem, with limited supervision</p>
+            <span class="cfp-pill">CFP – Advanced</span>
+          </div>
+          <div class="cfp-box cfp-stair" style="--cfp-h:285px;background:var(--cfp-lime)">
+            <b>3</b>
+            <h4>3 – Leads</h4>
+            <em>Owns</em>
+            <p>Resolve ambiguous, multi-issue decisions with incomplete information; design and improve financial
+              processes and policies; weigh trade-offs and sign off</p>
+            <span class="cfp-pill">CFP – Professional</span>
+          </div>
+          <div class="cfp-box cfp-stair" style="--cfp-h:330px;background:var(--cfp-pink)">
+            <b>4</b>
+            <h4>4 – Shapes</h4>
+            <em>Directs</em>
+            <p>Set enterprise financial direction, advise the board and be accountable for enterprise outcomes</p>
+            <span class="cfp-pill">CCFO Career Pathway</span>
+          </div>
+        </div>
+
+        <!-- Interactive Domain Weights Panel + Donut Chart -->
+        <div class="cfp-box cfp-weights mt-5 cfp-rv">
+          <div class="d-flex justify-content-between align-items-start flex-wrap gap-3 mb-4">
+            <div>
+              <h3 class="fs-2 mb-1">Domain weights</h3>
+              <p class="text-muted mb-0">Weights are the share of each exam's 100 scored items drawn from each domain.
+              </p>
+            </div>
+            <div class="cfp-toggle" role="group" aria-label="Choose CFP exam level">
+              <button type="button" class="cfp-on" aria-pressed="true" data-cfp-level="0">Advanced (L-1)</button>
+              <button type="button" aria-pressed="false" data-cfp-level="1">Professional (L-2)</button>
+            </div>
+          </div>
+
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-8">
+              <div class="cfp-wbars" id="cfpWeightBars">
+                <div class="cfp-wbar" data-cfp-w="20,18" style="--cfp-c:#ff8ad8">
+                  <span class="cfp-wbar__lbl">D1 Planning &amp; Performance</span>
+                  <div class="cfp-wbar__track">
+                    <div class="cfp-wbar__fill" style="width:80%"></div>
+                  </div>
+                  <span class="cfp-wbar__v">20%</span>
+                </div>
+                <div class="cfp-wbar" data-cfp-w="25,20" style="--cfp-c:var(--cfp-aqua)">
+                  <span class="cfp-wbar__lbl">D2 Risk &amp; Treasury</span>
+                  <div class="cfp-wbar__track">
+                    <div class="cfp-wbar__fill" style="width:100%"></div>
+                  </div>
+                  <span class="cfp-wbar__v">25%</span>
+                </div>
+                <div class="cfp-wbar" data-cfp-w="20,20" style="--cfp-c:var(--cfp-sun)">
+                  <span class="cfp-wbar__lbl">D3 Investment &amp; Capital</span>
+                  <div class="cfp-wbar__track">
+                    <div class="cfp-wbar__fill" style="width:80%"></div>
+                  </div>
+                  <span class="cfp-wbar__v">20%</span>
+                </div>
+                <div class="cfp-wbar" data-cfp-w="22,20" style="--cfp-c:var(--cfp-mint)">
+                  <span class="cfp-wbar__lbl">D4 Modeling &amp; Valuation</span>
+                  <div class="cfp-wbar__track">
+                    <div class="cfp-wbar__fill" style="width:88%"></div>
+                  </div>
+                  <span class="cfp-wbar__v">22%</span>
+                </div>
+                <div class="cfp-wbar" data-cfp-w="13,22" style="--cfp-c:var(--cfp-lavender)">
+                  <span class="cfp-wbar__lbl">D5 Ethical Governance &amp; Leadership</span>
+                  <div class="cfp-wbar__track">
+                    <div class="cfp-wbar__fill" style="width:52%"></div>
+                  </div>
+                  <span class="cfp-wbar__v">13%</span>
+                </div>
+              </div>
+
+              <div class="cfp-ethics-note mt-4">
+                <i class="fa-solid fa-scale-balanced me-2" aria-hidden="true"></i>
+                Beyond the D5 items, <strong>at least 10 items</strong> in each exam in other domains carry an embedded
+                ethical dimension — such as pressure to adjust a forecast, an optimistic investment case, a hedge that
+                drifts into speculation or a flattering adjustment to earnings.
+              </div>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="cfp-donut" role="img" aria-label="Exam weight distribution chart totaling 100 percent">
+                <svg viewBox="0 0 120 120" id="cfpDonutSvg">
+                  <circle cx="60" cy="60" r="46" stroke="#F4EFE3"></circle>
+                </svg>
+                <div class="cfp-donut__c">
+                  <div>
+                    <b id="cfpDonutTotal">100%</b>
+                    <span id="cfpDonutLabel">Advanced (L-1)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Side-by-side Domain Weight Tabulation -->
+          <div class="cfp-box cfp-table-box mt-4">
+            <div class="cfp-table-wrap" tabindex="0" role="region" aria-labelledby="cfp-weights-cap">
+              <table class="table cfp-table cfp-table--stack mb-0">
+                <caption id="cfp-weights-cap" class="visually-hidden">Exam domain weights for Advanced (L-1) and
+                  Professional (L-2)</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Domain</th>
+                    <th scope="col">Advanced (L-1)</th>
+                    <th scope="col">Professional (L-2)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">D1 Planning and Performance</th>
+                    <td data-label="Advanced (L-1)"><strong>20%</strong></td>
+                    <td data-label="Professional (L-2)"><strong>18%</strong></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">D2 Risk and Treasury</th>
+                    <td data-label="Advanced (L-1)"><strong>25%</strong></td>
+                    <td data-label="Professional (L-2)"><strong>20%</strong></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">D3 Investment and Capital</th>
+                    <td data-label="Advanced (L-1)"><strong>20%</strong></td>
+                    <td data-label="Professional (L-2)"><strong>20%</strong></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">D4 Modeling and Valuation</th>
+                    <td data-label="Advanced (L-1)"><strong>22%</strong></td>
+                    <td data-label="Professional (L-2)"><strong>20%</strong></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">D5 Ethical Governance and Leadership</th>
+                    <td data-label="Advanced (L-1)"><strong>13%</strong></td>
+                    <td data-label="Professional (L-2)"><strong>22%</strong></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Total</th>
+                    <td data-label="Advanced (L-1)"><strong>100%</strong></td>
+                    <td data-label="Professional (L-2)"><strong>100%</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Personal Attributes -->
+        <div class="cfp-box cfp-attrs cfp-rv">
+          <div class="row g-3 align-items-center">
+            <div class="col-lg-5">
+              <span class="cfp-pill mb-2">Underpinning Behavior</span>
+              <h3>Personal attributes</h3>
+              <p class="mb-0">
+                Assessed through scenario-based judgment items, the code of conduct and employer attestation of
+                experience.
+              </p>
+            </div>
+            <div class="col-lg-7">
+              <div class="cfp-chips mt-0">
+                <span style="--cfp-c:#fff">Integrity</span>
+                <span style="--cfp-c:#fff">Professional skepticism</span>
+                <span style="--cfp-c:#fff">Commercial judgment</span>
+                <span style="--cfp-c:#fff">Communication and influence</span>
+                <span style="--cfp-c:#fff">Risk awareness</span>
+                <span style="--cfp-c:#fff">Continuous learning</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. PREREQUISITES ==================== -->
+    <section class="cfp-sec cfp-prereq" id="sec-prerequisites" tabindex="-1">
+      <div class="container container-xxl">
+        <div class="cfp-num cfp-rv" style="--cfp-c:#fff"><b>04</b>Prerequisites</div>
+        <h2 class="cfp-title cfp-rv">Experience first, <mark style="--cfp-c:#fff">never training</mark></h2>
+        <p class="cfp-lede cfp-rv" style="color:var(--cfp-ink)">
+          Prerequisites make sure only candidates with relevant professional experience reach the exam. They are based
+          on education and experience, never on attending any particular training.
+        </p>
+
+        <!-- Interactive Route Selections (Level Filter + Cards/Table View) -->
+        <div class="d-flex justify-content-between align-items-center flex-wrap gap-3 mt-4 cfp-rv">
+          <div class="cfp-toggle" role="group" aria-label="Filter prerequisite routes by level">
+            <button type="button" class="cfp-on" aria-pressed="true" data-prereq-filter="all">All Routes</button>
+            <button type="button" aria-pressed="false" data-prereq-filter="l1">Level 1: Advanced</button>
+            <button type="button" aria-pressed="false" data-prereq-filter="l2">Level 2: Professional</button>
+          </div>
+          <div class="cfp-toggle" role="group" aria-label="Switch prerequisite layout view">
+            <button type="button" class="cfp-on" aria-pressed="true" data-prereq-view="cards">Route Cards</button>
+            <button type="button" aria-pressed="false" data-prereq-view="table">Table View</button>
+          </div>
+        </div>
+
+        <!-- Level 1 Group -->
+        <div class="cfp-prereq-group" data-prereq-group="l1">
+          <div class="cfp-lvhead cfp-rv">
+            <span class="cfp-pill" style="--cfp-c:var(--cfp-aqua)">Level 1</span>
+            <h3>CFP-Level-1: Advanced — one of the following routes:</h3>
+          </div>
+
+          <div class="row g-4 cfp-rvg" data-prereq-panel="cards">
+            <div class="col-md-6 col-lg-4">
+              <article class="cfp-box cfp-lift cfp-ticket">
+                <div class="cfp-ticket__l" style="--cfp-c:var(--cfp-aqua)">A</div>
+                <div class="cfp-ticket__r">
+                  <small>Route A · Education</small>
+                  <h4>Bachelor's degree or higher in Accounting, Finance or Business</h4>
+                  <p><strong>Relevant experience:</strong> 4 years in accounting or finance</p>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <article class="cfp-box cfp-lift cfp-ticket">
+                <div class="cfp-ticket__l" style="--cfp-c:var(--cfp-sun)">B</div>
+                <div class="cfp-ticket__r">
+                  <small>Route B · Degree + Technician / Diploma</small>
+                  <h4>Bachelor's degree in any discipline + Diploma or associate degree in Accounting/Finance, or
+                    Finance/accounting technician qualification (e.g. AAT or CAT)</h4>
+                  <p><strong>Relevant experience:</strong> 6 years in accounting or finance</p>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <article class="cfp-box cfp-lift cfp-ticket">
+                <div class="cfp-ticket__l" style="--cfp-c:var(--cfp-lime)">C</div>
+                <div class="cfp-ticket__r">
+                  <small>Route C · Partial Qualification</small>
+                  <h4>Partial completion of a recognized professional accountancy qualification (e.g. CPA, CFA, ACCA,
+                    CA, CMA or CIMA), with ≥ half of exams passed</h4>
+                  <p><strong>Relevant experience:</strong> 1 year in accounting or finance</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="cfp-box cfp-table-box" data-prereq-panel="table" hidden>
+            <div class="cfp-table-wrap" tabindex="0" role="region" aria-labelledby="cfp-l1-prereq-cap">
+              <table class="table cfp-table cfp-table--stack mb-0">
+                <caption id="cfp-l1-prereq-cap" class="visually-hidden">CFP Level 1 Advanced prerequisite routes
+                </caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Route</th>
+                    <th scope="col">Education</th>
+                    <th scope="col">Relevant experience</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row"><span class="cfp-pill" style="--cfp-c:var(--cfp-aqua)">Route A</span></th>
+                    <td data-label="Education">Bachelor's degree or higher in Accounting, Finance or Business</td>
+                    <td data-label="Relevant experience">4 years in accounting or finance</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><span class="cfp-pill" style="--cfp-c:var(--cfp-sun)">Route B</span></th>
+                    <td data-label="Education">Bachelor's degree in any discipline + Diploma or associate degree in
+                      Accounting/Finance, or any Finance/accounting technician qualification (for example AAT or CAT)
+                    </td>
+                    <td data-label="Relevant experience">6 years in accounting or finance</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><span class="cfp-pill" style="--cfp-c:var(--cfp-lime)">Route C</span></th>
+                    <td data-label="Education">Partial completion of a recognized professional accountancy qualification
+                      (for example CPA, CFA, ACCA, CA, CMA or CIMA), with at least half of its exams passed</td>
+                    <td data-label="Relevant experience">1 year in accounting or finance</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Level 2 Group -->
+        <div class="cfp-prereq-group" data-prereq-group="l2">
+          <div class="cfp-lvhead cfp-rv">
+            <span class="cfp-pill" style="--cfp-c:var(--cfp-sun)">Level 2</span>
+            <h3>CFP-Level-2: Professional — one of the following routes:</h3>
+          </div>
+
+          <div class="row g-4 cfp-rvg" data-prereq-panel="cards">
+            <div class="col-md-6">
+              <article class="cfp-box cfp-lift cfp-ticket">
+                <div class="cfp-ticket__l" style="--cfp-c:var(--cfp-mint)">A</div>
+                <div class="cfp-ticket__r">
+                  <small>Route A · Progression</small>
+                  <h4>CFP-Level-1 completed</h4>
+                  <p><strong>Relevant experience:</strong> Total 7 years' experience in Finance/Accounting, of which 3
+                    years in a Managerial/Supervisory Role</p>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6">
+              <article class="cfp-box cfp-lift cfp-ticket">
+                <div class="cfp-ticket__l" style="--cfp-c:var(--cfp-orange)">B</div>
+                <div class="cfp-ticket__r">
+                  <small>Route B · Direct Entry Degree</small>
+                  <h4>Direct entry: Bachelor's degree or higher in Accounting or Finance</h4>
+                  <p><strong>Relevant experience:</strong> 10 years in finance or accounting, including at least 3 in a
+                    supervisory or managerial role</p>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6">
+              <article class="cfp-box cfp-lift cfp-ticket">
+                <div class="cfp-ticket__l" style="--cfp-c:var(--cfp-indigo);color:#fff">C</div>
+                <div class="cfp-ticket__r">
+                  <small>Route C · Direct Entry Professional</small>
+                  <h4>Direct entry: Any professional qualification from a recognized Accounting/Finance body (e.g. CPA,
+                    ACCA, CA, CMA, CIMA or CFA)</h4>
+                  <p><strong>Relevant experience:</strong> 4 years post-qualification, including at least 2 in a
+                    supervisory or managerial role</p>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6">
+              <article class="cfp-box cfp-lift cfp-ticket">
+                <div class="cfp-ticket__l" style="--cfp-c:var(--cfp-lime)">D</div>
+                <div class="cfp-ticket__r">
+                  <small>Route D · Direct Entry CAP – Professional</small>
+                  <h4>Direct entry: Current CAP – Professional (AIFAP) certification</h4>
+                  <p><strong>Relevant experience:</strong> 2 years in a corporate finance, FP&amp;A, treasury or
+                    financial risk role after CAP – Professional certification</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="cfp-box cfp-table-box" data-prereq-panel="table" hidden>
+            <div class="cfp-table-wrap" tabindex="0" role="region" aria-labelledby="cfp-l2-prereq-cap">
+              <table class="table cfp-table cfp-table--stack mb-0">
+                <caption id="cfp-l2-prereq-cap" class="visually-hidden">CFP Level 2 Professional prerequisite routes
+                </caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Route</th>
+                    <th scope="col">Requirement</th>
+                    <th scope="col">Relevant experience</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row"><span class="cfp-pill" style="--cfp-c:var(--cfp-mint)">Route A</span></th>
+                    <td data-label="Requirement">CFP-Level-1 completed</td>
+                    <td data-label="Relevant experience">Total 7 years' experience in Finance/Accounting, of which 3
+                      years in a Managerial/Supervisory Role</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><span class="cfp-pill" style="--cfp-c:var(--cfp-orange)">Route B</span></th>
+                    <td data-label="Requirement">Direct entry: Bachelor's degree or higher in Accounting or Finance</td>
+                    <td data-label="Relevant experience">10 years in finance or accounting, including at least 3 in a
+                      supervisory or managerial role</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><span class="cfp-pill" style="--cfp-c:var(--cfp-indigo);color:#fff">Route C</span>
+                    </th>
+                    <td data-label="Requirement">Direct entry: Having any professional qualification from any recognized
+                      Accounting/Finance professional body (for example CPA, ACCA, CA, CMA, CIMA or CFA)</td>
+                    <td data-label="Relevant experience">4 years post-qualification, including at least 2 in a
+                      supervisory or managerial role</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><span class="cfp-pill" style="--cfp-c:var(--cfp-lime)">Route D</span></th>
+                    <td data-label="Requirement">Direct entry: Current CAP – Professional (AIFAP) certification</td>
+                    <td data-label="Relevant experience">2 years in a corporate finance, FP&amp;A, treasury or financial
+                      risk role after CAP – Professional certification</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Definitions -->
+        <div class="cfp-box cfp-defs cfp-rv">
+          <p><strong>Relevant experience:</strong> Paid work in corporate finance, FP&amp;A, budgeting and forecasting,
+            treasury and cash management, financial risk management, credit analysis, investment appraisal, financial
+            modeling and valuation, mergers and acquisitions or transaction services, corporate banking, financial or
+            management accounting, or finance roles in public practice.</p>
+          <p><strong>Supervisory or managerial experience:</strong> Accountability for people, a budget, a planning or
+            reporting cycle, a funding or treasury process, or a transaction.</p>
+        </div>
+
+        <!-- Evidence & Verification Stats -->
+        <div class="row g-4 mt-2 cfp-rvg">
+          <div class="col-lg-6">
+            <div class="cfp-box cfp-evid">
+              <h3>Application evidence</h3>
+              <ul class="cfp-check mt-3">
+                <li>Proof of education or professional membership</li>
+                <li>A structured experience record, attested by a current or former employer or line manager</li>
+                <li>A signed declaration accepting the AIFAP Code of Conduct (Section 9)</li>
+                <li>A declaration of any criminal conviction, regulatory sanction or professional disciplinary finding
+                  relevant to finance, accounting or financial services roles</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="cfp-box cfp-bigstat" style="background:var(--cfp-sun)">
+              <b>≥<span data-cfp-count="10">10</span>%</b>
+              <h4>Verification</h4>
+              <p>AIFAP reviews every application against the prerequisites and verifies a random sample of at least 10%,
+                plus any application with doubtful evidence, directly with the attesting employer or awarding
+                institution. A false declaration leads to refusal, or later to withdrawal of certification.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="cfp-box cfp-bigstat" style="background:var(--cfp-aqua)">
+              <b><span data-cfp-count="12">12</span><small class="fs-2"> mo</small></b>
+              <h4>Eligibility period</h4>
+              <p>Once approved, an applicant has 12 months to sit the exam.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. ASSESSMENT CRITERIA ==================== -->
+    <section class="cfp-sec" id="sec-criteria" tabindex="-1">
+      <div class="container container-xxl">
+        <div class="cfp-num cfp-rv" style="--cfp-c:var(--cfp-mint)"><b>05</b>Assessment Criteria</div>
+        <h2 class="cfp-title cfp-rv">Explore every <mark style="--cfp-c:var(--cfp-mint)">criterion</mark></h2>
+        <p class="cfp-lede cfp-rv">
+          Each domain has a competence statement, weighted assessment criteria and performance indicators. Criterion
+          weights are the number of scored exam items drawn from that criterion at each level; a dash means the
+          criterion is not assessed at that level. Performance indicators describe what a correct response must show,
+          and guide item writers and reviewers.
+        </p>
+
+        <!-- Single-Row Horizontal Scrollable Domain Selector Tabs -->
+        <div class="cfp-dpick cfp-rv" role="tablist" aria-label="Choose a CFP domain">
+          <button type="button" role="tab" id="tab-d1" aria-selected="true" tabindex="0" class="cfp-on"
+            data-cfp-dom="d1" style="--cfp-c:#ff8ad8"><i></i>D1 Planning &amp; Performance</button>
+          <button type="button" role="tab" id="tab-d2" aria-selected="false" tabindex="-1" data-cfp-dom="d2"
+            style="--cfp-c:var(--cfp-aqua)"><i></i>D2 Risk &amp; Treasury</button>
+          <button type="button" role="tab" id="tab-d3" aria-selected="false" tabindex="-1" data-cfp-dom="d3"
+            style="--cfp-c:var(--cfp-sun)"><i></i>D3 Investment &amp; Capital</button>
+          <button type="button" role="tab" id="tab-d4" aria-selected="false" tabindex="-1" data-cfp-dom="d4"
+            style="--cfp-c:var(--cfp-mint)"><i></i>D4 Modeling &amp; Valuation</button>
+          <button type="button" role="tab" id="tab-d5" aria-selected="false" tabindex="-1" data-cfp-dom="d5"
+            style="--cfp-c:var(--cfp-lavender)"><i></i>D5 Ethical Governance &amp; Leadership</button>
+        </div>
+
+        <!-- D1 Panel -->
+        <div class="cfp-dpanel cfp-on" id="cfp-dp-d1" role="tabpanel" aria-labelledby="tab-d1" style="--cfp-c:#ff8ad8">
+          <div class="cfp-box cfp-dpanel__head">
+            <small>D1</small>
+            <h3>Planning and Performance</h3>
+            <p class="mb-0"><strong>Competence statement.</strong> Turns strategy into financial plans, budgets and
+              forecasts that managers can own, explains and improves profitability, and provides performance information
+              and challenge that shape business decisions.</p>
+            <div class="cfp-dpanel__w">
+              <span>Advanced 20%</span>
+              <span>Professional 18%</span>
+            </div>
+          </div>
+
+          <div class="cfp-crit">
+            <div class="cfp-box cfp-crit__row">
+              <span class="cfp-crit__code">D1.1</span>
+              <span class="cfp-crit__txt">Prepare long-term corporate financial plans, forecast financial statements and
+                estimate external funding needs consistent with strategy, risk appetite and funding capacity</span>
+              <div class="cfp-crit__items">
+                <div class="cfp-crit__lv"><span>L-1</span>
+                  <div class="cfp-crit__bar"><i style="width:66.7%"></i></div><b>6</b>
+                </div>
+                <div class="cfp-crit__lv cfp-crit__lv--2"><span>L-2</span>
+                  <div class="cfp-crit__bar"><i style="width:33.3%"></i></div><b>3</b>
+                </div>
+              </div>
+            </div>
+            <div class="cfp-box cfp-crit__row">
+              <span class="cfp-crit__code">D1.2</span>
+              <span class="cfp-crit__txt">Prepare functional, master and flexible budgets, apply zero-based,
+                activity-based, rolling and priority-based techniques, and analyze variances</span>
+              <div class="cfp-crit__items">
+                <div class="cfp-crit__lv"><span>L-1</span>
+                  <div class="cfp-crit__bar"><i style="width:88.9%"></i></div><b>8</b>
+                </div>
+                <div class="cfp-crit__lv cfp-crit__lv--2"><span>L-2</span>
+                  <div class="cfp-crit__bar"><i style="width:22.2%"></i></div><b>2</b>
+                </div>
+              </div>
+            </div>
+            <div class="cfp-box cfp-crit__row">
+              <span class="cfp-crit__code">D1.3</span>
+              <span class="cfp-crit__txt">Design integrated business planning cycles and driver-based, rolling and
+                predictive forecasts, and measure forecast accuracy and bias</span>
+              <div class="cfp-crit__items">
+                <div class="cfp-crit__lv"><span>L-1</span>
+                  <div class="cfp-crit__bar"><i style="width:33.3%"></i></div><b>3</b>
+                </div>
+                <div class="cfp-crit__lv cfp-crit__lv--2"><span>L-2</span>
+                  <div class="cfp-crit__bar"><i style="width:55.6%"></i></div><b>5</b>
+                </div>
+              </div>
+            </div>
+            <div class="cfp-box cfp-crit__row">
+              <span class="cfp-crit__code">D1.4</span>
+              <span class="cfp-crit__txt">Analyze customer, product and channel profitability and cost-to-serve, and
+                evaluate pricing and cost transformation decisions</span>
+              <div class="cfp-crit__items">
+                <div class="cfp-crit__lv"><span>L-1</span>
+                  <div class="cfp-crit__bar"><i style="width:33.3%"></i></div><b>3</b>
+                </div>
+                <div class="cfp-crit__lv cfp-crit__lv--2"><span>L-2</span>
+                  <div class="cfp-crit__bar"><i style="width:44.4%"></i></div><b>4</b>
+                </div>
+              </div>
+            </div>
+            <div class="cfp-box cfp-crit__row">
+              <span class="cfp-crit__code">D1.5</span>
+              <span class="cfp-crit__txt">Design value-based performance measures and management reporting, and
+                challenge and influence operational decisions as a business partner</span>
+              <div class="cfp-crit__items">
+                <div class="cfp-crit__lv cfp-crit__na"><span>L-1</span>
+                  <div class="cfp-crit__bar"><i style="width:0%"></i></div><b>—</b>
+                </div>
+                <div class="cfp-crit__lv cfp-crit__lv--2"><span>L-2</span>
+                  <div class="cfp-crit__bar"><i style="width:44.4%"></i></div><b>4</b>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cfp-box cfp-pi">
+            <h4>Performance indicators</h4>
+            <ul class="cfp-check">
+              <li>Builds plans and forecasts from operational drivers, not by adding a percentage to last year</li>
+              <li>Flexes budgets to actual activity before analyzing variances, and separates controllable from
+                uncontrollable causes</li>
+              <li>Selects a budgeting approach that fits the organization's volatility, cost structure and culture</li>
+              <li>Recognizes sandbagging, optimism bias and forecast bias, and measures accuracy with a suitable error
+                measure</li>
+              <li>Uses full cost-to-serve, not gross margin alone, when judging customer, product or channel
+                profitability</li>
+              <li>Chooses performance measures that predict value and avoid rewarding the wrong behavior</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- D2 Panel -->
+        <div class="cfp-dpanel" id="cfp-dp-d2" role="tabpanel" aria-labelledby="tab-d2" hidden="until-found"
+          style="--cfp-c:var(--cfp-aqua)">
+          <div class="cfp-box cfp-dpanel__head">
+            <small>D2</small>
+            <h3>Risk and Treasury</h3>
+            <p class="mb-0"><strong>Competence statement.</strong> Keeps the organization liquid and funded, measures
+              and manages market and credit risk within policy, detects financial distress early, and leads the
+              financial response when shocks combine.</p>
+            <div class="cfp-dpanel__w">
+              <span>Advanced 25%</span>
+              <span>Professional 20%</span>
+            </div>
+          </div>
+
+          <div class="cfp-crit">
+            <div class="cfp-box cfp-crit__row">
+              <span class="cfp-crit__code">D2.1</span>
+              <span class="cfp-crit__txt">Prepare cash budgets and short-term cash forecasts, and manage the cash
+                conversion cycle and working capital</span>
+              <div class="cfp-crit__items">
+                <div class="cfp-crit__lv"><span>L-1</span>
+                  <div class="cfp-crit__bar"><i style="width:66.7%"></i></div><b>6</b>
+                </div>
+                <div class="cfp-crit__lv cfp-crit__lv--2"><span>L-2</span>
+                  <div class="cfp-crit__bar"><i style="width:22.2%"></i></div><b>2</b>
+                </div>
+              </div>
+            </div>
+            <div class="cfp-box cfp-crit__row">
+              <span class="cfp-crit__code">D2.2</span>
+              <span class="cfp-crit__txt">Measure and manage liquidity, funding concentration and refinancing risk, and
+                design group treasury structures, including cash pooling, intercompany funding, bank facilities and
+                covenants</span>
+              <div class="cfp-crit__items">
+                <div class="cfp-crit__lv"><span>L-1</span>
+                  <div class="cfp-crit__bar"><i style="width:55.6%"></i></div><b>5</b>
+                </div>
+                <div class="cfp-crit__lv cfp-crit__lv--2"><span>L-2</span>
+                  <div class="cfp-crit__bar"><i style="width:55.6%"></i></div><b>5</b>
+                </div>
+              </div>
+            </div>
+            <div class="cfp-box cfp-crit__row">
+              <span class="cfp-crit__code">D2.3</span>
+              <span class="cfp-crit__txt">Identify and measure foreign exchange, interest rate and commodity exposures,
+                and select, evaluate and control hedging instruments and hedging policy</span>
+              <div class="cfp-crit__items">
+                <div class="cfp-crit__lv"><span>L-1</span>
+                  <div class="cfp-crit__bar"><i style="width:55.6%"></i></div><b>5</b>
+                </div>
+                <div class="cfp-crit__lv cfp-crit__lv--2"><span>L-2</span>
+                  <div class="cfp-crit__bar"><i style="width:66.7%"></i></div><b>6</b>
+                </div>
+              </div>
+            </div>
+            <div class="cfp-box cfp-crit__row">
+              <span class="cfp-crit__code">D2.4</span>
+              <span class="cfp-crit__txt">Assess the credit quality of customers and counterparties, calculate expected
+                loss, and design credit limits and mitigation</span>
+              <div class="cfp-crit__items">
+                <div class="cfp-crit__lv"><span>L-1</span>
+                  <div class="cfp-crit__bar"><i style="width:55.6%"></i></div><b>5</b>
+                </div>
+                <div class="cfp-crit__lv cfp-crit__lv--2"><span>L-2</span>
+                  <div class="cfp-crit__bar"><i style="width:22.2%"></i></div><b>2</b>
+                </div>
+              </div>
+            </div>
+            <div class="cfp-box cfp-crit__row">
+              <span class="cfp-crit__code">D2.5</span>
+              <span class="cfp-crit__txt">Identify financial distress using warning indicators and prediction models,
+                and design combined and reverse stress tests, contingency funding plans and crisis responses</span>
+              <div class="cfp-crit__items">
+                <div class="cfp-crit__lv"><span>L-1</span>
+                  <div class="cfp-crit__bar"><i style="width:44.4%"></i></div><b>4</b>
+                </div>
+                <div class="cfp-crit__lv cfp-crit__lv--2"><span>L-2</span>
+                  <div class="cfp-crit__bar"><i style="width:55.6%"></i></div><b>5</b>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cfp-box cfp-pi">
+            <h4>Performance indicators</h4>
+            <ul class="cfp-check">
+              <li>Distinguishes profit from cash, and quantifies the cash effect of working capital changes correctly
+              </li>
+              <li>Measures liquidity with ratios, maturity gaps and cash runway, and sets buffers and covenant headroom
+                that fit the risk</li>
+              <li>Classifies transaction, translation and economic exposures correctly and hedges to policy, never to a
+                view</li>
+              <li>Compares forwards, money market hedges, options and swaps on effective cost and residual risk</li>
+              <li>Calculates expected loss from probability of default, exposure at default and loss given default, and
+                recognizes concentration</li>
+              <li>Designs stress scenarios that are severe but plausible, identifies trigger points and acts before
+                covenants are breached</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- D3 Panel -->
+        <div class="cfp-dpanel" id="cfp-dp-d3" role="tabpanel" aria-labelledby="tab-d3" hidden="until-found"
+          style="--cfp-c:var(--cfp-sun)">
+          <div class="cfp-box cfp-dpanel__head">
+            <small>D3</small>
+            <h3>Investment and Capital</h3>
+            <p class="mb-0"><strong>Competence statement.</strong> Funds the organization at an acceptable cost and
+              risk, invests capital only where it earns more than its cost, sets financial policy that supports
+              strategy, and leads restructuring when performance fails.</p>
+            <div class="cfp-dpanel__w">
+              <span>Advanced 20%</span>
+              <span>Professional 20%</span>
+            </div>
+          </div>
+
+          <div class="cfp-crit">
+            <div class="cfp-box cfp-crit__row">
+              <span class="cfp-crit__code">D3.1</span>
+              <span class="cfp-crit__txt">Evaluate internal and external, short- and long-term sources of finance,
+                including debt, equity, leases, hybrids, trade finance and Islamic finance, and recommend funding for a
+                need</span>
+              <div class="cfp-crit__items">
+                <div class="cfp-crit__lv"><span>L-1</span>
+                  <div class="cfp-crit__bar"><i style="width:66.7%"></i></div><b>6</b>
+                </div>
+                <div class="cfp-crit__lv cfp-crit__lv--2"><span>L-2</span>
+                  <div class="cfp-crit__bar"><i style="width:22.2%"></i></div><b>2</b>
+                </div>
+              </div>
+            </div>
+            <div class="cfp-box cfp-crit__row">
+              <span class="cfp-crit__code">D3.2</span>
+              <span class="cfp-crit__txt">Estimate the cost of equity, cost of debt and WACC, and assess how capital
+                structure affects risk and value</span>
+              <div class="cfp-crit__items">
+                <div class="cfp-crit__lv"><span>L-1</span>
+                  <div class="cfp-crit__bar"><i style="width:66.7%"></i></div><b>6</b>
+                </div>
+                <div class="cfp-crit__lv cfp-crit__lv--2"><span>L-2</span>
+                  <div class="cfp-crit__bar"><i style="width:33.3%"></i></div><b>3</b>
+                </div>
+              </div>
+            </div>
+            <div class="cfp-box cfp-crit__row">
+              <span class="cfp-crit__code">D3.3</span>
+              <span class="cfp-crit__txt">Appraise and rank investments using payback, ARR, NPV, IRR and profitability
+                index, adjusting for tax, inflation, risk and capital rationing, and value real options</span>
+              <div class="cfp-crit__items">
+                <div class="cfp-crit__lv"><span>L-1</span>
+                  <div class="cfp-crit__bar"><i style="width:88.9%"></i></div><b>8</b>
+                </div>
+                <div class="cfp-crit__lv cfp-crit__lv--2"><span>L-2</span>
+                  <div class="cfp-crit__bar"><i style="width:55.6%"></i></div><b>5</b>
+                </div>
+              </div>
+            </div>
+            <div class="cfp-box cfp-crit__row">
+              <span class="cfp-crit__code">D3.4</span>
+              <span class="cfp-crit__txt">Set financial strategy and policies on leverage, dividends and liquidity,
+                allocate capital across businesses, and measure value creation using economic profit and ROIC</span>
+              <div class="cfp-crit__items">
+                <div class="cfp-crit__lv cfp-crit__na"><span>L-1</span>
+                  <div class="cfp-crit__bar"><i style="width:0%"></i></div><b>—</b>
+                </div>
+                <div class="cfp-crit__lv cfp-crit__lv--2"><span>L-2</span>
+                  <div class="cfp-crit__bar"><i style="width:55.6%"></i></div><b>5</b>
+                </div>
+              </div>
+            </div>
+            <div class="cfp-box cfp-crit__row">
+              <span class="cfp-crit__code">D3.5</span>
+              <span class="cfp-crit__txt">Diagnose decline and evaluate refinancing, debt-for-equity, asset sale and
+                divestment options, and lead turnaround plans and stakeholder negotiations</span>
+              <div class="cfp-crit__items">
+                <div class="cfp-crit__lv cfp-crit__na"><span>L-1</span>
+                  <div class="cfp-crit__bar"><i style="width:0%"></i></div><b>—</b>
+                </div>
+                <div class="cfp-crit__lv cfp-crit__lv--2"><span>L-2</span>
+                  <div class="cfp-crit__bar"><i style="width:55.6%"></i></div><b>5</b>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cfp-box cfp-pi">
+            <h4>Performance indicators</h4>
+            <ul class="cfp-check">
+              <li>Matches the funding instrument to the duration, size and risk of the need and to the business's stage
+              </li>
+              <li>Uses market values and after-tax cost of debt in WACC, and a risk-adjusted rate for projects with
+                different risk</li>
+              <li>Includes only relevant, incremental cash flows, including tax, working capital and inflation effects,
+                and excludes sunk and financing costs</li>
+              <li>Prefers NPV when methods conflict, and ranks projects correctly under capital rationing</li>
+              <li>Distinguishes value creation (return above the cost of capital) from growth, profit or EPS alone</li>
+              <li>Stabilizes cash first in a turnaround and treats creditors and shareholders fairly under the law</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- D4 Panel -->
+        <div class="cfp-dpanel" id="cfp-dp-d4" role="tabpanel" aria-labelledby="tab-d4" hidden="until-found"
+          style="--cfp-c:var(--cfp-mint)">
+          <div class="cfp-box cfp-dpanel__head">
+            <small>D4</small>
+            <h3>Modeling and Valuation</h3>
+            <p class="mb-0"><strong>Competence statement.</strong> Builds transparent, accurate financial models, values
+              businesses and transactions with defensible judgments, and evaluates deals and cross-border investments on
+              their real risks and value.</p>
+            <div class="cfp-dpanel__w">
+              <span>Advanced 22%</span>
+              <span>Professional 20%</span>
+            </div>
+          </div>
+
+          <div class="cfp-crit">
+            <div class="cfp-box cfp-crit__row">
+              <span class="cfp-crit__code">D4.1</span>
+              <span class="cfp-crit__txt">Build structured, driver-based revenue and cost models and integrated
+                three-statement models with working capital, capital expenditure and debt schedules and error
+                checks</span>
+              <div class="cfp-crit__items">
+                <div class="cfp-crit__lv"><span>L-1</span>
+                  <div class="cfp-crit__bar"><i style="width:100%"></i></div><b>9</b>
+                </div>
+                <div class="cfp-crit__lv cfp-crit__lv--2"><span>L-2</span>
+                  <div class="cfp-crit__bar"><i style="width:22.2%"></i></div><b>2</b>
+                </div>
+              </div>
+            </div>
+            <div class="cfp-box cfp-crit__row">
+              <span class="cfp-crit__code">D4.2</span>
+              <span class="cfp-crit__txt">Apply scenario, sensitivity and break-even analysis, and communicate the
+                drivers that most affect profit, cash, funding and value</span>
+              <div class="cfp-crit__items">
+                <div class="cfp-crit__lv"><span>L-1</span>
+                  <div class="cfp-crit__bar"><i style="width:55.6%"></i></div><b>5</b>
+                </div>
+                <div class="cfp-crit__lv cfp-crit__lv--2"><span>L-2</span>
+                  <div class="cfp-crit__bar"><i style="width:22.2%"></i></div><b>2</b>
+                </div>
+              </div>
+            </div>
+            <div class="cfp-box cfp-crit__row">
+              <span class="cfp-crit__code">D4.3</span>
+              <span class="cfp-crit__txt">Value businesses using DCF, trading and transaction multiples and APV, bridge
+                enterprise value to equity value, and present a valuation range</span>
+              <div class="cfp-crit__items">
+                <div class="cfp-crit__lv"><span>L-1</span>
+                  <div class="cfp-crit__bar"><i style="width:88.9%"></i></div><b>8</b>
+                </div>
+                <div class="cfp-crit__lv cfp-crit__lv--2"><span>L-2</span>
+                  <div class="cfp-crit__bar"><i style="width:66.7%"></i></div><b>6</b>
+                </div>
+              </div>
+            </div>
+            <div class="cfp-box cfp-crit__row">
+              <span class="cfp-crit__code">D4.4</span>
+              <span class="cfp-crit__txt">Perform financial due diligence, including quality of earnings, normalized
+                working capital, net debt and debt-like items, quantify synergies, and structure and finance
+                transactions</span>
+              <div class="cfp-crit__items">
+                <div class="cfp-crit__lv cfp-crit__na"><span>L-1</span>
+                  <div class="cfp-crit__bar"><i style="width:0%"></i></div><b>—</b>
+                </div>
+                <div class="cfp-crit__lv cfp-crit__lv--2"><span>L-2</span>
+                  <div class="cfp-crit__bar"><i style="width:66.7%"></i></div><b>6</b>
+                </div>
+              </div>
+            </div>
+            <div class="cfp-box cfp-crit__row">
+              <span class="cfp-crit__code">D4.5</span>
+              <span class="cfp-crit__txt">Appraise cross-border investments, including country risk, currency,
+                repatriation limits, withholding taxes, transfer pricing and the global minimum tax</span>
+              <div class="cfp-crit__items">
+                <div class="cfp-crit__lv cfp-crit__na"><span>L-1</span>
+                  <div class="cfp-crit__bar"><i style="width:0%"></i></div><b>—</b>
+                </div>
+                <div class="cfp-crit__lv cfp-crit__lv--2"><span>L-2</span>
+                  <div class="cfp-crit__bar"><i style="width:44.4%"></i></div><b>4</b>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cfp-box cfp-pi">
+            <h4>Performance indicators</h4>
+            <ul class="cfp-check">
+              <li>Separates inputs, calculations and outputs, documents assumptions and makes the balance sheet balance
+                without plugs</li>
+              <li>Derives unlevered free cash flow correctly and applies a terminal value consistent with long-term
+                growth and returns</li>
+              <li>Bridges enterprise value to equity value completely, including debt-like items and non-controlling
+                interests</li>
+              <li>Explains why DCF, multiples and APV differ, and selects and adjusts comparables with care</li>
+              <li>Challenges EBITDA adjustments and synergy estimates that flatter a deal, and prices integration costs
+              </li>
+              <li>Reflects country risk in cash flows or the discount rate without double counting, and keeps tax
+                structures lawful and supported by substance</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- D5 Panel -->
+        <div class="cfp-dpanel" id="cfp-dp-d5" role="tabpanel" aria-labelledby="tab-d5" hidden="until-found"
+          style="--cfp-c:var(--cfp-lavender)">
+          <div class="cfp-box cfp-dpanel__head">
+            <small>D5</small>
+            <h3>Ethical Governance and Leadership</h3>
+            <p class="mb-0"><strong>Competence statement.</strong> Governs risk and financial decisions with integrity,
+              integrates sustainability into financial choices, leads the finance function through change, and gives
+              boards and investors clear, honest and defensible advice.</p>
+            <div class="cfp-dpanel__w">
+              <span>Advanced 13%</span>
+              <span>Professional 22%</span>
+            </div>
+          </div>
+
+          <div class="cfp-crit">
+            <div class="cfp-box cfp-crit__row">
+              <span class="cfp-crit__code">D5.1</span>
+              <span class="cfp-crit__txt">Apply enterprise risk management frameworks (COSO ERM and ISO 31000),
+                including risk registers, heat maps, risk appetite, key risk indicators and risk reporting to the
+                board</span>
+              <div class="cfp-crit__items">
+                <div class="cfp-crit__lv"><span>L-1</span>
+                  <div class="cfp-crit__bar"><i style="width:88.9%"></i></div><b>8</b>
+                </div>
+                <div class="cfp-crit__lv cfp-crit__lv--2"><span>L-2</span>
+                  <div class="cfp-crit__bar"><i style="width:33.3%"></i></div><b>3</b>
+                </div>
+              </div>
+            </div>
+            <div class="cfp-box cfp-crit__row">
+              <span class="cfp-crit__code">D5.2</span>
+              <span class="cfp-crit__txt">Identify threats to the fundamental principles of the IESBA Code, resolve
+                ethical dilemmas, design delegation of authority and escalate concerns, including non-compliance with
+                laws and regulations</span>
+              <div class="cfp-crit__items">
+                <div class="cfp-crit__lv"><span>L-1</span>
+                  <div class="cfp-crit__bar"><i style="width:55.6%"></i></div><b>5</b>
+                </div>
+                <div class="cfp-crit__lv cfp-crit__lv--2"><span>L-2</span>
+                  <div class="cfp-crit__bar"><i style="width:55.6%"></i></div><b>5</b>
+                </div>
+              </div>
+            </div>
+            <div class="cfp-box cfp-crit__row">
+              <span class="cfp-crit__code">D5.3</span>
+              <span class="cfp-crit__txt">Evaluate climate-related financial risks and sustainability investments,
+                select green or sustainability-linked financing, and build credible transition plans</span>
+              <div class="cfp-crit__items">
+                <div class="cfp-crit__lv cfp-crit__na"><span>L-1</span>
+                  <div class="cfp-crit__bar"><i style="width:0%"></i></div><b>—</b>
+                </div>
+                <div class="cfp-crit__lv cfp-crit__lv--2"><span>L-2</span>
+                  <div class="cfp-crit__bar"><i style="width:44.4%"></i></div><b>4</b>
+                </div>
+              </div>
+            </div>
+            <div class="cfp-box cfp-crit__row">
+              <span class="cfp-crit__code">D5.4</span>
+              <span class="cfp-crit__txt">Assess the finance operating model and set an analytics, automation and AI
+                strategy with controls over its risks, and lead capability building and change</span>
+              <div class="cfp-crit__items">
+                <div class="cfp-crit__lv cfp-crit__na"><span>L-1</span>
+                  <div class="cfp-crit__bar"><i style="width:0%"></i></div><b>—</b>
+                </div>
+                <div class="cfp-crit__lv cfp-crit__lv--2"><span>L-2</span>
+                  <div class="cfp-crit__bar"><i style="width:44.4%"></i></div><b>4</b>
+                </div>
+              </div>
+            </div>
+            <div class="cfp-box cfp-crit__row">
+              <span class="cfp-crit__code">D5.5</span>
+              <span class="cfp-crit__txt">Write board papers and investor communications, and present and defend
+                integrated financial recommendations</span>
+              <div class="cfp-crit__items">
+                <div class="cfp-crit__lv cfp-crit__na"><span>L-1</span>
+                  <div class="cfp-crit__bar"><i style="width:0%"></i></div><b>—</b>
+                </div>
+                <div class="cfp-crit__lv cfp-crit__lv--2"><span>L-2</span>
+                  <div class="cfp-crit__bar"><i style="width:66.7%"></i></div><b>6</b>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cfp-box cfp-pi">
+            <h4>Performance indicators</h4>
+            <ul class="cfp-check">
+              <li>Links risk appetite to measurable limits and key risk indicators, not general statements</li>
+              <li>Names the ethical threat correctly and chooses safeguards that reduce it to an acceptable level, or
+                declines the action</li>
+              <li>Escalates through management and those charged with governance before considering external disclosure
+                or resignation</li>
+              <li>Builds carbon prices and climate scenarios into cash flows and appraisals, and recognizes greenwashing
+              </li>
+              <li>Keeps human review and accountability over automated and AI outputs used in financial decisions</li>
+              <li>Presents a range and its uncertainty honestly, with options, risks and a clear recommendation</li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="cfp-crit-note">Note: A dash (—) indicates criteria not assessed at CFP-Level-1 (Advanced). All 25
+          criteria are assessed at CFP-Level-2 (Professional).</p>
+
+        <!-- Criteria Summary -->
+        <div class="cfp-sum cfp-rvg">
+          <div class="cfp-box cfp-sum__card" style="background:var(--cfp-aqua)">
+            <h4>CFP-Level-1</h4>
+            <div><b>5</b><span>Domains</span></div>
+            <div><b>17</b><span>Criteria assessed</span></div>
+            <div><b>100</b><span>Scored items</span></div>
+          </div>
+          <div class="cfp-box cfp-sum__card" style="background:var(--cfp-lime)">
+            <h4>CFP-Level-2</h4>
+            <div><b>5</b><span>Domains</span></div>
+            <div><b>25</b><span>Criteria assessed</span></div>
+            <div><b>100</b><span>Scored items</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. ASSESSMENT METHOD & EXAM ==================== -->
+    <section class="cfp-sec cfp-exam" id="sec-exam" tabindex="-1">
+      <div class="container container-xxl">
+        <div class="cfp-num cfp-rv" style="--cfp-c:var(--cfp-pink)"><b>06</b>Assessment Method &amp; Exam Specification
+        </div>
+        <h2 class="cfp-title cfp-rv">One proctored <mark style="--cfp-c:var(--cfp-pink)">exam</mark> per level</h2>
+        <p class="cfp-lede cfp-rv">
+          Each level is assessed by a single proctored, computer-based multiple-choice exam. Competence is inferred from
+          scenario-based items that require candidates to calculate, model, analyze and choose the best decision or
+          action, not to recall facts.
+        </p>
+
+        <!-- Exam Specification Table -->
+        <div class="cfp-box cfp-spec mt-4 mt-md-5 cfp-rv">
+          <div class="cfp-table-wrap" tabindex="0" role="region" aria-labelledby="cfp-exam-cap">
+            <table class="table cfp-table cfp-table--stack mb-0">
+              <caption id="cfp-exam-cap" class="visually-hidden">CFP Level 1 and Level 2 exam specifications</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Feature</th>
+                  <th scope="col">CFP-Level-1 (Advanced)</th>
+                  <th scope="col">CFP-Level-2 (Professional)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Scored items</th>
+                  <td data-label="CFP-Level-1"><strong>100</strong></td>
+                  <td data-label="CFP-Level-2"><strong>100</strong></td>
+                </tr>
+                <tr>
+                  <th scope="row">Unscored pretest items (not identified to candidates)</th>
+                  <td data-label="CFP-Level-1">Up to 20</td>
+                  <td data-label="CFP-Level-2">Up to 20</td>
+                </tr>
+                <tr>
+                  <th scope="row">Duration</th>
+                  <td data-label="CFP-Level-1">3 hours</td>
+                  <td data-label="CFP-Level-2">4 hours</td>
+                </tr>
+                <tr>
+                  <th scope="row">Cognitive mix (recall : application : analysis and judgment)</th>
+                  <td data-label="CFP-Level-1">10 : 55 : 35</td>
+                  <td data-label="CFP-Level-2">0 : 35 : 65</td>
+                </tr>
+                <tr>
+                  <th scope="row">Item formats</th>
+                  <td data-label="CFP-Level-1">Single best answer, calculation, multiple response, 3–5 item case
+                    clusters, including interpretation of model and spreadsheet outputs</td>
+                  <td data-label="CFP-Level-2">Same, with extended strategy, treasury, transaction and board cases and
+                    "best next action" items</td>
+                </tr>
+                <tr>
+                  <th scope="row">Delivery</th>
+                  <td data-label="CFP-Level-1">Test center or online proctoring</td>
+                  <td data-label="CFP-Level-2">Test center or online proctoring</td>
+                </tr>
+                <tr>
+                  <th scope="row">Materials allowed</th>
+                  <td data-label="CFP-Level-1">On-screen financial calculator, formula sheet and discount and annuity
+                    tables</td>
+                  <td data-label="CFP-Level-2">On-screen financial calculator, formula sheet and discount and annuity
+                    tables</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Cognitive Mix & Passing Standard -->
+        <div class="row g-4 mt-2 cfp-rvg">
+          <div class="col-lg-7">
+            <div class="cfp-box cfp-mix">
+              <h3>Cognitive mix</h3>
+              <h4>CFP-Level-1 (10 : 55 : 35)</h4>
+              <div class="cfp-stack" role="img"
+                aria-label="Level 1 cognitive mix: 10% recall, 55% application, 35% analysis and judgment">
+                <span style="width:10%;background:var(--cfp-sun)">10%</span>
+                <span style="width:55%;background:var(--cfp-aqua)">55%</span>
+                <span style="width:35%;background:var(--cfp-pink)">35%</span>
+              </div>
+
+              <h4>CFP-Level-2 (0 : 35 : 65)</h4>
+              <div class="cfp-stack" role="img"
+                aria-label="Level 2 cognitive mix: 0% recall, 35% application, 65% analysis and judgment">
+                <span style="width:35%;background:var(--cfp-aqua)">35%</span>
+                <span style="width:65%;background:var(--cfp-pink)">65%</span>
+              </div>
+
+              <div class="cfp-legend">
+                <span><i style="background:var(--cfp-sun)"></i>Recall</span>
+                <span><i style="background:var(--cfp-aqua)"></i>Application</span>
+                <span><i style="background:var(--cfp-pink)"></i>Analysis &amp; Judgment</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="cfp-box cfp-pass" style="background:var(--cfp-lime)">
+              <h3 class="fs-2 mb-0">Passing standard</h3>
+              <div class="cfp-pass__row">
+                <b><span data-cfp-count="70" style="font-size: 46px;">70</span>%</b>
+                <span>is the passing mark</span>
+              </div>
+              <div class="cfp-pass__row">
+                <b><span data-cfp-count="80" style="font-size: 46px;">80</span>%+</b>
+                <span>is a pass with distinction</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item Development -->
+        <h3 class="mt-5 mb-3 fs-2 text-white cfp-rv">Item development</h3>
+        <ol class="cfp-steps cfp-rvg">
+          <li class="cfp-box">Every item is linked to one assessment criterion and one cognitive level.</li>
+          <li class="cfp-box">Each item is written by a trained subject-matter expert, then independently reviewed for
+            technical accuracy, relevance, clarity, bias and currency of standards and market practice.</li>
+          <li class="cfp-box">Distractors reflect real errors made in practice, such as a wrong discount rate, an
+            irrelevant or missed cash flow, an incomplete enterprise-to-equity bridge, a hedge that increases risk or a
+            plausible but second-best action.</li>
+          <li class="cfp-box">New items are pretested unscored, and only items with acceptable difficulty and
+            discrimination become scored.</li>
+        </ol>
+
+        <!-- 4 Exam Policy Cards -->
+        <div class="row g-4 mt-2 cfp-rvg">
+          <div class="col-md-6 col-lg-3">
+            <div class="cfp-box cfp-info">
+              <h4><span style="--cfp-c:var(--cfp-aqua)"><i class="fa-solid fa-chart-simple"
+                    aria-hidden="true"></i></span>Results</h4>
+              <p>Candidates receive a pass or fail decision with diagnostic feedback by domain (below, near or above
+                standard). Item-level answers are not released.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="cfp-box cfp-info">
+              <h4><span style="--cfp-c:var(--cfp-sun)"><i class="fa-solid fa-rotate"
+                    aria-hidden="true"></i></span>Retakes</h4>
+              <p>A candidate who fails may retake after 30 days, up to two attempts within any 12-month period. Each
+                attempt draws on a different exam form.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="cfp-box cfp-info">
+              <h4><span style="--cfp-c:var(--cfp-mint)"><i class="fa-solid fa-universal-access"
+                    aria-hidden="true"></i></span>Accommodations</h4>
+              <p>Candidates with a documented disability or medical condition may request adjustments, such as extra
+                time or assistive technology, that do not change the competence being measured.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="cfp-box cfp-info">
+              <h4><span style="--cfp-c:var(--cfp-pink)"><i class="fa-solid fa-lock" aria-hidden="true"></i></span>Exam
+                security</h4>
+              <p>Candidates verify identity and sign an NDA. Item banks rotate, forms are randomized, and proctoring and
+                data forensics detect irregularities. No AI tools, spreadsheets or unauthorized aids are allowed;
+                misconduct cancels results and may bar certification.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Remote Examination -->
+        <div class="cfp-remote cfp-rv">
+          <div class="cfp-remote__head">
+            <div>
+              <h3>Remote examination</h3>
+              <p>Online proctored exams must give confidence in exam integrity equivalent to a supervised test center.
+                AIFAP remains responsible for remote delivery even when a third-party proctoring provider runs it.</p>
+            </div>
+            <div class="d-flex gap-2">
+              <button type="button" class="cfp-btn cfp-btn--sm cfp-rem-prev" aria-label="Previous safeguard"><i
+                  class="fa-solid fa-arrow-left" aria-hidden="true"></i></button>
+              <button type="button" class="cfp-btn cfp-btn--sm cfp-rem-next" aria-label="Next safeguard"><i
+                  class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+            </div>
+          </div>
+
+          <div class="swiper cfp-swiper--remote">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="cfp-box cfp-rcard" style="--cfp-c:var(--cfp-aqua)">
+                  <b>01</b>
+                  <p>Identity verification against government-issued photo ID before the exam starts, with checks
+                    repeated during it.</p>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="cfp-box cfp-rcard" style="--cfp-c:var(--cfp-lime)">
+                  <b>02</b>
+                  <p>A room and desk scan, a single screen, and a lockdown browser that blocks other applications.</p>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="cfp-box cfp-rcard" style="--cfp-c:var(--cfp-sun)">
+                  <b>03</b>
+                  <p>Continuous video and audio monitoring by a live proctor, an AI-assisted proctor, or both.</p>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="cfp-box cfp-rcard" style="--cfp-c:var(--cfp-pink)">
+                  <b>04</b>
+                  <p>Encrypted delivery and storage of exam content and recordings, kept only as long as needed.</p>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="cfp-box cfp-rcard" style="--cfp-c:var(--cfp-mint)">
+                  <b>05</b>
+                  <p>Documented handling of technical failures, including rescheduling at no cost when the fault is not
+                    the candidate's.</p>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="cfp-box cfp-rcard" style="--cfp-c:var(--cfp-orange)">
+                  <b>06</b>
+                  <p>Human review of every AI-generated misconduct flag before any adverse action (Section 11).</p>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-pagination mt-4 position-static"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. CERTIFICATION, SURVEILLANCE & RECERTIFICATION ==================== -->
+    <section class="cfp-sec" id="sec-certification" tabindex="-1">
+      <div class="container container-xxl">
+        <div class="cfp-num cfp-rv" style="--cfp-c:var(--cfp-aqua)"><b>07</b>Decision, Surveillance &amp;
+          Recertification</div>
+        <h2 class="cfp-title cfp-rv">The certification <mark style="--cfp-c:var(--cfp-aqua)">life cycle</mark></h2>
+        <p class="cfp-lede cfp-rv">
+          Impartial certification decisions, verifiable public credentials, annual surveillance, structured 3-year CPD
+          renewal and clear progression pathways.
+        </p>
+
+        <ol class="cfp-life mt-5">
+          <li class="cfp-lstep">
+            <span class="cfp-life__dot" style="--cfp-c:var(--cfp-lime)"><i class="fa-solid fa-gavel"
+                aria-hidden="true"></i></span>
+            <div class="cfp-box cfp-life__card">
+              <h3>Certification decision</h3>
+              <p class="mb-0">A certification officer who took no part in the candidate's assessment makes the decision.
+                It is based on three things: confirmed eligibility, a passing exam result and an accepted Code of
+                Conduct declaration. The decision cannot be delegated to a training provider.</p>
+            </div>
+          </li>
+
+          <li class="cfp-lstep">
+            <span class="cfp-life__dot" style="--cfp-c:var(--cfp-aqua)"><i class="fa-solid fa-certificate"
+                aria-hidden="true"></i></span>
+            <div class="cfp-box cfp-life__card">
+              <h3>Certificate &amp; public register</h3>
+              <p class="mb-0">Successful candidates receive a certificate and verifiable digital badge showing the name,
+                designation and level, certificate number, issue date and expiry date. They are added to AIFAP's public
+                register.</p>
+            </div>
+          </li>
+
+          <li class="cfp-lstep">
+            <span class="cfp-life__dot" style="--cfp-c:var(--cfp-sun)"><i class="fa-solid fa-calendar-check"
+                aria-hidden="true"></i></span>
+            <div class="cfp-box cfp-life__card">
+              <h3>Surveillance (annual)</h3>
+              <p class="mb-2">Each year, the certified person must:</p>
+              <ul class="cfp-check">
+                <li>Confirm continued compliance with the Code of Conduct</li>
+                <li>Declare any new criminal, regulatory or disciplinary matters</li>
+                <li>Log continuing professional development (CPD) for the year</li>
+                <li>Pay the annual maintenance fee</li>
+              </ul>
+              <p class="mt-2 mb-0 fw-semibold">AIFAP audits at least 10% of annual returns against evidence.</p>
+            </div>
+          </li>
+
+          <li class="cfp-lstep">
+            <span class="cfp-life__dot" style="--cfp-c:var(--cfp-pink)"><i class="fa-solid fa-arrows-rotate"
+                aria-hidden="true"></i></span>
+            <div class="cfp-box cfp-life__card">
+              <h3>Recertification (every three years)</h3>
+              <p class="mb-3">Certification is renewed when the person meets all of these requirements:</p>
+              <div class="cfp-box cfp-table-box mb-3">
+                <div class="cfp-table-wrap" tabindex="0" role="region" aria-labelledby="cfp-cpd-cap">
+                  <table class="table cfp-table cfp-table--stack mb-0">
+                    <caption id="cfp-cpd-cap" class="visually-hidden">Three-year recertification CPD and continued
+                      practice requirements</caption>
+                    <thead>
+                      <tr>
+                        <th scope="col">Requirement</th>
+                        <th scope="col">Per year</th>
+                        <th scope="col">Per 3-year cycle</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <th scope="row">Total CPD</th>
+                        <td data-label="Per year"><span class="cfp-cpdbar" style="width:52px;background:var(--cfp-lime)"
+                            aria-hidden="true"></span>20 hours</td>
+                        <td data-label="Per 3-year cycle">60 hours</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Verifiable CPD</th>
+                        <td data-label="Per year"><span class="cfp-cpdbar" style="width:28px;background:var(--cfp-aqua)"
+                            aria-hidden="true"></span>10 hours</td>
+                        <td data-label="Per 3-year cycle">30 hours</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Ethics and governance CPD</th>
+                        <td data-label="Per year"><span class="cfp-cpdbar" style="width:16px;background:var(--cfp-pink)"
+                            aria-hidden="true"></span>4 hours</td>
+                        <td data-label="Per 3-year cycle">12 hours</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Technical update CPD <small class="d-block fw-normal text-muted">(markets,
+                            treasury, valuation, tax, regulation or sustainability finance)</small></th>
+                        <td data-label="Per year"><span class="cfp-cpdbar" style="width:16px;background:var(--cfp-sun)"
+                            aria-hidden="true"></span>4 hours</td>
+                        <td data-label="Per 3-year cycle">12 hours</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Continued practice</th>
+                        <td data-label="Per year">—</td>
+                        <td data-label="Per 3-year cycle">At least 24 months in a relevant finance role during the cycle
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <p class="mb-1">CPD must be relevant to the five competence domains and is reviewed for relevance, not
+                only hours.</p>
+              <p class="mb-0">A person who does not meet the continued-practice requirement may recertify by passing the
+                current exam for their level.</p>
+            </div>
+          </li>
+
+          <li class="cfp-lstep">
+            <span class="cfp-life__dot" style="--cfp-c:var(--cfp-coral);color:#fff"><i
+                class="fa-solid fa-hourglass-half" aria-hidden="true"></i></span>
+            <div class="cfp-box cfp-life__card">
+              <h3>Lapse &amp; reinstatement</h3>
+              <p class="mb-0">A person who misses the renewal deadline has a <strong>90-day grace period</strong>,
+                during which they may not use the designation. After that, certification expires. Reinstatement within
+                12 months requires completing the missing requirements; after 12 months, the person must re-apply and
+                pass the exam.</p>
+            </div>
+          </li>
+
+          <li class="cfp-lstep">
+            <span class="cfp-life__dot" style="--cfp-c:var(--cfp-mint)"><i class="fa-solid fa-arrow-trend-up"
+                aria-hidden="true"></i></span>
+            <div class="cfp-box cfp-life__card">
+              <h3>Progression</h3>
+              <p class="mb-0">A CFP-Level-1 holder who certifies at Level 2 moves to a new three-year cycle from the
+                Level 2 issue date. A CFP-Level-2 holder who later meets the <strong>CCFO</strong> prerequisites may
+                apply for the CCFO credential.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ==================== 8. SUSPENSION, WITHDRAWAL, SCOPE CHANGE & MARKS ==================== -->
+    <section class="cfp-sec pt-0" id="sec-marks" tabindex="-1">
+      <div class="container container-xxl">
+        <div class="cfp-num cfp-rv" style="--cfp-c:var(--cfp-orange)"><b>08</b>Suspension, Withdrawal, Scope Change
+          &amp; Marks</div>
+        <h2 class="cfp-title cfp-rv">Protecting the <mark style="--cfp-c:var(--cfp-orange)">designation</mark></h2>
+        <p class="cfp-lede cfp-rv">
+          Clear enforcement rules for suspension, withdrawal, scope changes and proper use of certificates and marks.
+        </p>
+
+        <div class="row g-4 mt-4 cfp-rvg">
+          <div class="col-lg-6">
+            <div class="cfp-box cfp-card h-100" style="background:#FFF2D9">
+              <span class="cfp-pill mb-3" style="--cfp-c:var(--cfp-sun)">Up to 6 months</span>
+              <h3>Suspension</h3>
+              <p class="mb-3">AIFAP may suspend certification for up to six months when:</p>
+              <ul class="cfp-check cfp-check--x">
+                <li>Annual surveillance requirements or fees are not met</li>
+                <li>A complaint or investigation raises a credible concern about conduct or competence</li>
+                <li>The certified person misuses the certificate or designation</li>
+              </ul>
+              <p class="mt-3 mb-0 fw-semibold">During suspension, the person must not use the designation, and the
+                public register shows the status as suspended.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="cfp-box cfp-card h-100" style="background:#FFE5E8">
+              <span class="cfp-pill mb-3" style="--cfp-c:var(--cfp-coral);color:#fff">Immediate revocation</span>
+              <h3>Withdrawal</h3>
+              <p class="mb-3">AIFAP withdraws certification when:</p>
+              <ul class="cfp-check cfp-check--x">
+                <li>A disciplinary panel finds a serious breach of the Code of Conduct</li>
+                <li>The person is convicted of a crime involving fraud, dishonesty, market abuse or financial
+                  misconduct, or is barred by a regulator or professional body from finance, accounting or financial
+                  services roles</li>
+                <li>Application or exam misconduct is discovered, including false experience claims</li>
+                <li>The cause of a suspension is not resolved in time</li>
+              </ul>
+              <p class="mt-3 mb-0 fw-semibold">A person whose certification is withdrawn must stop using the
+                designation, certificate and badge immediately. Re-application is possible only after a period set by
+                the disciplinary panel.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="cfp-box cfp-card h-100" style="background:#E6FBFF">
+              <span class="cfp-pill mb-3" style="--cfp-c:var(--cfp-aqua)">Upward only</span>
+              <h3>Scope change</h3>
+              <p class="mb-0">
+                The scope of a certification changes only through the scheme's own rules: a CFP-Level-1 holder extends
+                scope by meeting the Level 2 prerequisites and passing the Level 2 exam. <strong>Scope is never reduced
+                  from Level 2 to Level 1</strong> to avoid surveillance, recertification or disciplinary requirements.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="cfp-box cfp-card h-100" style="background:var(--cfp-ink);color:#fff">
+              <span class="cfp-pill mb-3" style="--cfp-c:var(--cfp-lime);color:var(--cfp-ink)">Strict Mark Rules</span>
+              <h3 class="text-white">Use of certificates and marks</h3>
+              <ul class="cfp-check mt-3 cfp-check--dark">
+                <li><strong>Only persons with current certification may use "CFP" or the AIFAP certification
+                    mark.</strong> CFP-Level-1 holders use the full designation <strong>"CFP – Advanced"</strong> and
+                  may not use the post-nominal "CFP" alone.</li>
+                <li>The designation applies to the person, never to an employer, product or training course.</li>
+                <li>Training providers may not state or imply that their courses lead to, guarantee or are required for
+                  certification.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 9. CODE OF CONDUCT ==================== -->
+    <section class="cfp-sec cfp-code" id="sec-code" tabindex="-1">
+      <div class="container container-xxl">
+        <div class="cfp-num cfp-rv" style="--cfp-c:var(--cfp-sun)"><b>09</b>Code of Conduct</div>
+        <h2 class="cfp-title cfp-rv">Five principles, <mark style="--cfp-c:var(--cfp-sun)">one standard</mark></h2>
+        <p class="cfp-lede cfp-rv">
+          Every candidate and certified person signs and follows this code, which is aligned with the five fundamental
+          principles of the IESBA Code.
+        </p>
+
+        <div class="row g-4 mt-4 cfp-rvg">
+          <div class="col-md-6 col-lg-4">
+            <article class="cfp-box cfp-lift cfp-pcard" style="--cfp-c:var(--cfp-lime)">
+              <span class="cfp-pcard__n">01</span>
+              <h3>Integrity</h3>
+              <p>Be straightforward and honest in all professional and business relationships, and never be associated
+                with forecasts, models, valuations or reports that are false or misleading.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="cfp-box cfp-lift cfp-pcard" style="--cfp-c:var(--cfp-aqua)">
+              <span class="cfp-pcard__n">02</span>
+              <h3>Objectivity</h3>
+              <p>Do not allow bias, conflicts of interest or undue influence to override professional judgment,
+                including in transactions, investment proposals and supplier or bank selection. Disclose conflicts to
+                those charged with governance.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="cfp-box cfp-lift cfp-pcard" style="--cfp-c:var(--cfp-sun)">
+              <span class="cfp-pcard__n">03</span>
+              <h3>Professional competence and due care</h3>
+              <p>Keep competence current with changes in markets, standards, tax and technology, act diligently and work
+                within the limits of one's expertise.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-6">
+            <article class="cfp-box cfp-lift cfp-pcard" style="--cfp-c:var(--cfp-pink)">
+              <span class="cfp-pcard__n">04</span>
+              <h3>Confidentiality</h3>
+              <p>Protect confidential information and never use it for personal advantage, including trading on inside
+                information about transactions, results or funding.</p>
+            </article>
+          </div>
+          <div class="col-md-12 col-lg-6">
+            <article class="cfp-box cfp-lift cfp-pcard" style="--cfp-c:var(--cfp-mint)">
+              <span class="cfp-pcard__n">05</span>
+              <h3>Professional behavior</h3>
+              <p>Comply with laws and regulations, and avoid conduct that discredits the profession.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="cfp-box cfp-commit mt-4 cfp-rv">
+          <h3>Certified persons also commit to:</h3>
+          <ul class="cfp-check mt-3">
+            <li>Respond to suspected fraud, bribery, market abuse or other non-compliance by escalating within the
+              organization and, where required, to the appropriate authority</li>
+            <li>Never manipulate forecasts, models, valuations or risk measures, never conceal debt or risk, and never
+              pressure others to do so</li>
+            <li>Never use derivatives or treasury activity for speculation outside approved policy</li>
+            <li>Represent their certification accurately and use the designation only while it is current</li>
+            <li>Cooperate with any AIFAP investigation and report relevant convictions or sanctions within 30 days</li>
+            <li>Keep AIFAP examination content confidential</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 10. SCHEME GOVERNANCE & SUMMARY CTA ==================== -->
+    <section class="cfp-sec" id="sec-governance" tabindex="-1">
+      <div class="container container-xxl">
+        <div class="cfp-num cfp-rv" style="--cfp-c:var(--cfp-mint)"><b>10</b>Scheme Governance</div>
+        <h2 class="cfp-title cfp-rv">Records, <mark style="--cfp-c:var(--cfp-mint)">appeals</mark> &amp; complaints</h2>
+        <p class="cfp-lede cfp-rv">
+          Transparent governance protects candidate confidentiality, ensures independent review of appeals — including
+          human review of any AI-assisted flags — and resolves complaints promptly.
+        </p>
+
+        <div class="row g-4 mt-4 cfp-rvg">
+          <div class="col-lg-4">
+            <article class="cfp-box cfp-lift cfp-gov h-100" style="--cfp-c:var(--cfp-aqua)">
+              <div class="cfp-gov__head">
+                <span class="cfp-pill">Data Protection</span>
+                <b>Cycle + 1</b>
+              </div>
+              <h3>Confidentiality and records</h3>
+              <p>
+                Candidate information is kept confidential and disclosed only with consent or where law requires.
+                Application, exam and certification records are kept for at least the certification cycle plus one
+                further cycle.
+              </p>
+            </article>
+          </div>
+
+          <div class="col-lg-4">
+            <article class="cfp-box cfp-lift cfp-gov h-100" style="--cfp-c:var(--cfp-sun)">
+              <div class="cfp-gov__head">
+                <span class="cfp-pill">Independent Panel</span>
+                <b>30d / 60d</b>
+              </div>
+              <h3>Appeals</h3>
+              <p>
+                A candidate or certified person may appeal any certification decision, including eligibility, exam
+                results or suspension, within <strong>30 days</strong>. An appeals panel independent of the original
+                decision handles the appeal and responds within <strong>60 days</strong>. Where AI contributed to the
+                decision under appeal, such as a proctoring flag or automated screening, the panel reviews the
+                underlying evidence itself and does not rely on the AI output. The panel's decision is final within
+                AIFAP.
+              </p>
+            </article>
+          </div>
+
+          <div class="col-lg-4">
+            <article class="cfp-box cfp-lift cfp-gov h-100" style="--cfp-c:var(--cfp-pink)">
+              <div class="cfp-gov__head">
+                <span class="cfp-pill">Public Trust</span>
+                <b>10 work days</b>
+              </div>
+              <h3>Complaints</h3>
+              <p>
+                Anyone may complain about a certified person's conduct or about AIFAP's certification process. AIFAP
+                acknowledges complaints within <strong>10 working days</strong>, investigates them and informs the
+                complainant of the outcome.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Closing CTA Box -->
+        <div class="cfp-box cfp-cta mt-5 cfp-rv">
+          <span class="cfp-pill mb-3" style="--cfp-c:var(--cfp-sun)">AIFAP/ISO/IEC 17024:2026/CFP</span>
+          <h2>Certified Finance Professional (CFP)</h2>
+          <p class="mt-3 mx-auto">
+            Competency-based personnel certification across five CFP PRIME domains, two progressive tiers, and one
+            independent ISO/IEC 17024:2026 standard.
+          </p>
+          <div class="d-flex justify-content-center flex-wrap gap-3 mt-4">
+            <a href="#sec-overview" class="cfp-btn" style="--cfp-c:var(--cfp-lime)">
+              Back to Overview <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+            </a>
+            <a href="#sec-criteria" class="cfp-btn" style="--cfp-c:var(--cfp-aqua)">
+              Review Criteria
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="cfp-footer">
+    <div class="container container-xxl">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center gap-3">
+        <div>
+          <strong class="d-block fs-5">Certified Finance Professional (CFP) Certification Scheme</strong>
+          <small>American Institute of Finance &amp; Accounting Professional (AIFAP), USA · Reference: AIFAP/ISO/IEC
+            17024:2026/CFP</small>
+        </div>
+        <div class="d-flex flex-wrap gap-2">
+          <a href="#sec-overview" class="cfp-pill" style="--cfp-c:var(--cfp-lime)">Overview</a>
+          <a href="#sec-framework" class="cfp-pill" style="--cfp-c:var(--cfp-sun)">Framework</a>
+          <a href="#sec-prerequisites" class="cfp-pill" style="--cfp-c:var(--cfp-pink)">Prerequisites</a>
+          <a href="#sec-criteria" class="cfp-pill" style="--cfp-c:var(--cfp-mint)">Criteria</a>
+          <a href="#sec-exam" class="cfp-pill" style="--cfp-c:var(--cfp-orange)">Exam</a>
+          <a href="#sec-governance" class="cfp-pill" style="--cfp-c:var(--cfp-aqua)">Governance</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Go To Top Floating Button -->
+  <button type="button" class="cfp-top-btn" id="cfpTopBtn" aria-label="Scroll back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Scripts: Bootstrap 5.3.9, Swiper, GSAP -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" crossorigin="anonymous"></script>
+  <script>
+    /* =========================================================
+   Certified Finance Professional (CFP) Scheme
+   Interactive Controls, Charts, Accessible Tabs & Scroll Sync
+   ========================================================= */
+    (function () {
+      'use strict';
+
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      /* ---------- 1. Scroll Progress Bar & Go-To-Top ---------- */
+      var progressBar = document.getElementById('cfpProgress');
+      var topBtn = document.getElementById('cfpTopBtn');
+
+      function updateScrollUI() {
+        var doc = document.documentElement;
+        var scrollTop = window.scrollY || doc.scrollTop || 0;
+        var maxScroll = (doc.scrollHeight - doc.clientHeight) || 1;
+        var pct = Math.min(100, Math.max(0, (scrollTop / maxScroll) * 100));
+        if (progressBar) {
+          progressBar.style.width = pct.toFixed(2) + '%';
+        }
+        if (topBtn) {
+          topBtn.classList.toggle('show', scrollTop > 360);
+        }
+      }
+
+      window.addEventListener('scroll', updateScrollUI, { passive: true });
+      updateScrollUI();
+
+      if (topBtn) {
+        topBtn.addEventListener('click', function () {
+          window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+        });
+      }
+
+      /* ---------- 2. Active Section Highlighting (Navbar, Drawer & Rail) ---------- */
+      var navLinks = Array.prototype.slice.call(document.querySelectorAll('#cfp-nav-links .nav-link'));
+      var drawerLinks = Array.prototype.slice.call(document.querySelectorAll('.cfp-drawer-links a'));
+      var railLinks = Array.prototype.slice.call(document.querySelectorAll('#cfpRail a'));
+      var sections = Array.prototype.slice.call(document.querySelectorAll('main > section[id]'));
+
+      function setActiveSection(id) {
+        var href = '#' + id;
+        navLinks.forEach(function (a) {
+          var isCurrent = a.getAttribute('href') === href;
+          a.classList.toggle('active', isCurrent);
+          a.setAttribute('aria-current', isCurrent ? 'true' : 'false');
+        });
+        drawerLinks.forEach(function (a) {
+          var isCurrent = a.getAttribute('href') === href;
+          a.classList.toggle('active', isCurrent);
+          a.setAttribute('aria-current', isCurrent ? 'true' : 'false');
+        });
+        railLinks.forEach(function (a) {
+          var isCurrent = a.getAttribute('href') === href;
+          a.classList.toggle('cfp-on', isCurrent);
+          a.setAttribute('aria-current', isCurrent ? 'true' : 'false');
+        });
+      }
+
+      if (window.CSS && window.CSS.supports && window.CSS.supports('scroll-target-group: auto')) {
+        var syncNativeTarget = function () {
+          var current = document.querySelector('#cfp-nav-links a:target-current');
+          if (current) {
+            var targetId = (current.getAttribute('href') || '').replace('#', '');
+            if (targetId) setActiveSection(targetId);
+          }
+        };
+        syncNativeTarget();
+        document.addEventListener('scrollend', syncNativeTarget, { passive: true });
+      }
+
+      if ('IntersectionObserver' in window && sections.length) {
+        var secObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              setActiveSection(entry.target.id);
+            }
+          });
+        }, { rootMargin: '-28% 0px -60% 0px', threshold: 0.01 });
+
+        sections.forEach(function (sec) {
+          secObserver.observe(sec);
+        });
+      }
+
+      /* ---------- 3. Section 2: JTA Level Highlight Selection ---------- */
+      var jtaButtons = Array.prototype.slice.call(document.querySelectorAll('[data-jta-filter]'));
+      var jtaTable = document.getElementById('cfpJtaTable');
+
+      jtaButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var mode = btn.getAttribute('data-jta-filter');
+          jtaButtons.forEach(function (b) {
+            var on = b === btn;
+            b.classList.toggle('cfp-on', on);
+            b.setAttribute('aria-pressed', on ? 'true' : 'false');
+          });
+          if (!jtaTable) return;
+          jtaTable.classList.remove('is-focus-l1', 'is-focus-l2');
+          if (mode === 'l1') jtaTable.classList.add('is-focus-l1');
+          if (mode === 'l2') jtaTable.classList.add('is-focus-l2');
+        });
+      });
+
+      /* ---------- 4. Section 3: Domain Weights Level Toggle + SVG Donut ---------- */
+      var weightButtons = Array.prototype.slice.call(document.querySelectorAll('[data-cfp-level]'));
+      var weightBars = Array.prototype.slice.call(document.querySelectorAll('#cfpWeightBars .cfp-wbar'));
+      var donutSvg = document.getElementById('cfpDonutSvg');
+      var donutLabel = document.getElementById('cfpDonutLabel');
+      var donutColors = ['#ff8ad8', '#22D3EE', '#FFC93C', '#2EE6A6', '#B9A6FF'];
+      var donutCircles = [];
+
+      if (donutSvg) {
+        var radius = 46;
+        var circumference = 2 * Math.PI * radius;
+        weightBars.forEach(function (_, idx) {
+          var circle = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+          circle.setAttribute('cx', '60');
+          circle.setAttribute('cy', '60');
+          circle.setAttribute('r', String(radius));
+          circle.setAttribute('stroke', donutColors[idx % donutColors.length]);
+          circle.setAttribute('stroke-dasharray', '0 ' + circumference.toFixed(2));
+          circle.setAttribute('stroke-dashoffset', '0');
+          donutSvg.appendChild(circle);
+          donutCircles.push(circle);
+        });
+      }
+
+      function renderWeights(levelIdx) {
+        var values = weightBars.map(function (row) {
+          var parts = (row.getAttribute('data-cfp-w') || '0,0').split(',');
+          return parseFloat(parts[levelIdx]) || 0;
+        });
+
+        var maxVal = Math.max.apply(null, values) || 25;
+
+        weightBars.forEach(function (row, idx) {
+          var val = values[idx];
+          var fill = row.querySelector('.cfp-wbar__fill');
+          var label = row.querySelector('.cfp-wbar__v');
+          if (fill) {
+            fill.style.width = ((val / maxVal) * 100).toFixed(1) + '%';
+          }
+          if (label) {
+            label.textContent = val + '%';
+          }
+        });
+
+        if (donutCircles.length) {
+          var radius = 46;
+          var circumference = 2 * Math.PI * radius;
+          var cumulative = 0;
+          values.forEach(function (val, idx) {
+            var segLen = (val / 100) * circumference;
+            var gap = Math.max(0, segLen - 1.5);
+            donutCircles[idx].setAttribute('stroke-dasharray', gap.toFixed(2) + ' ' + circumference.toFixed(2));
+            donutCircles[idx].setAttribute('stroke-dashoffset', (-cumulative).toFixed(2));
+            cumulative += segLen;
+          });
+        }
+
+        if (donutLabel) {
+          donutLabel.textContent = levelIdx === 0 ? 'Advanced (L-1)' : 'Professional (L-2)';
+        }
+      }
+
+      weightButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var idx = parseInt(btn.getAttribute('data-cfp-level'), 10) || 0;
+          weightButtons.forEach(function (b) {
+            var on = b === btn;
+            b.classList.toggle('cfp-on', on);
+            b.setAttribute('aria-pressed', on ? 'true' : 'false');
+          });
+          renderWeights(idx);
+        });
+      });
+
+      if (weightBars.length) {
+        renderWeights(0);
+      }
+
+      /* ---------- 5. Section 4: Prerequisites Level Filter & View Mode ---------- */
+      var prereqButtons = Array.prototype.slice.call(document.querySelectorAll('[data-prereq-filter]'));
+      var prereqGroups = Array.prototype.slice.call(document.querySelectorAll('[data-prereq-group]'));
+      var prereqViewButtons = Array.prototype.slice.call(document.querySelectorAll('[data-prereq-view]'));
+      var prereqViewTargets = Array.prototype.slice.call(document.querySelectorAll('[data-prereq-panel]'));
+
+      prereqButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var filter = btn.getAttribute('data-prereq-filter');
+          prereqButtons.forEach(function (b) {
+            var on = b === btn;
+            b.classList.toggle('cfp-on', on);
+            b.setAttribute('aria-pressed', on ? 'true' : 'false');
+          });
+          prereqGroups.forEach(function (grp) {
+            var grpId = grp.getAttribute('data-prereq-group');
+            var show = (filter === 'all' || filter === grpId);
+            grp.hidden = !show;
+          });
+        });
+      });
+
+      prereqViewButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var mode = btn.getAttribute('data-prereq-view');
+          prereqViewButtons.forEach(function (b) {
+            var on = b === btn;
+            b.classList.toggle('cfp-on', on);
+            b.setAttribute('aria-pressed', on ? 'true' : 'false');
+          });
+          prereqViewTargets.forEach(function (panel) {
+            panel.hidden = panel.getAttribute('data-prereq-panel') !== mode;
+          });
+        });
+      });
+
+      /* ---------- 6. Section 5: Interactive Domain Criteria Tabs ---------- */
+      var domButtons = Array.prototype.slice.call(document.querySelectorAll('[data-cfp-dom]'));
+      var domPanels = Array.prototype.slice.call(document.querySelectorAll('.cfp-dpanel'));
+
+      function activateDomainTab(btn, shouldScrollTab) {
+        if (!btn) return;
+        var targetId = 'cfp-dp-' + btn.getAttribute('data-cfp-dom');
+        domButtons.forEach(function (b) {
+          var active = b === btn;
+          b.classList.toggle('cfp-on', active);
+          b.setAttribute('aria-selected', active ? 'true' : 'false');
+          b.setAttribute('tabindex', active ? '0' : '-1');
+        });
+
+        domPanels.forEach(function (panel) {
+          var show = panel.id === targetId;
+          if (show) {
+            panel.removeAttribute('hidden');
+            panel.classList.add('cfp-on');
+          } else {
+            panel.setAttribute('hidden', 'until-found');
+            panel.classList.remove('cfp-on');
+          }
+        });
+
+        if (shouldScrollTab && btn.scrollIntoView) {
+          btn.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+        }
+
+        var activePanel = document.getElementById(targetId);
+        if (window.gsap && !reduce && activePanel) {
+          window.gsap.fromTo(
+            activePanel.querySelectorAll('.cfp-crit__row'),
+            { x: -16, opacity: 0 },
+            { x: 0, opacity: 1, duration: 0.35, stagger: 0.04, ease: 'power2.out', clearProps: 'transform,opacity' }
+          );
+        }
+
+        if (window.ScrollTrigger) {
+          window.ScrollTrigger.refresh();
+        }
+      }
+
+      domButtons.forEach(function (btn, index) {
+        btn.addEventListener('click', function () {
+          activateDomainTab(btn, true);
+        });
+
+        btn.addEventListener('keydown', function (e) {
+          var nextIdx = null;
+          if (e.key === 'ArrowRight') nextIdx = (index + 1) % domButtons.length;
+          else if (e.key === 'ArrowLeft') nextIdx = (index - 1 + domButtons.length) % domButtons.length;
+          else if (e.key === 'Home') nextIdx = 0;
+          else if (e.key === 'End') nextIdx = domButtons.length - 1;
+
+          if (nextIdx !== null) {
+            e.preventDefault();
+            domButtons[nextIdx].focus();
+            activateDomainTab(domButtons[nextIdx], true);
+          }
+        });
+      });
+
+      // Reveal matching domain panel automatically on browser Find-in-Page
+      domPanels.forEach(function (panel) {
+        panel.addEventListener('beforematch', function () {
+          var domKey = panel.id.replace('cfp-dp-', '');
+          var matchingBtn = document.querySelector('[data-cfp-dom="' + domKey + '"]');
+          if (matchingBtn) activateDomainTab(matchingBtn, true);
+        });
+      });
+
+      // PRIME Pillar tiles in Section 3 jump to Section 5 and open the domain tab
+      var primeTiles = Array.prototype.slice.call(document.querySelectorAll('[data-jump-dom]'));
+      primeTiles.forEach(function (tile) {
+        tile.addEventListener('click', function () {
+          var key = tile.getAttribute('data-jump-dom');
+          var tabBtn = document.querySelector('[data-cfp-dom="' + key + '"]');
+          if (tabBtn) activateDomainTab(tabBtn, true);
+          var sec5 = document.getElementById('sec-criteria');
+          if (sec5) {
+            sec5.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
+          }
+        });
+      });
+
+      /* ---------- 7. Section 6: Remote Examination Swiper ---------- */
+      if (window.Swiper) {
+        var remSwiper = document.querySelector('.cfp-swiper--remote');
+        if (remSwiper) {
+          new window.Swiper(remSwiper, {
+            slidesPerView: 1.05,
+            spaceBetween: 14,
+            grabCursor: true,
+            pagination: {
+              el: remSwiper.querySelector('.swiper-pagination'),
+              clickable: true
+            },
+            navigation: {
+              prevEl: '.cfp-rem-prev',
+              nextEl: '.cfp-rem-next'
+            },
+            breakpoints: {
+              420: { slidesPerView: 1.35, spaceBetween: 16 },
+              576: { slidesPerView: 2.05, spaceBetween: 18 },
+              992: { slidesPerView: 3.1, spaceBetween: 20 }
+            }
+          });
+        }
+      }
+
+      /* ---------- 8. Counters & Timeline Progress ---------- */
+      function animateCount(el) {
+        var target = parseFloat(el.getAttribute('data-cfp-count'));
+        if (isNaN(target) || !window.gsap || reduce) {
+          el.textContent = target;
+          return;
+        }
+        var state = { v: 0 };
+        window.gsap.to(state, {
+          v: target,
+          duration: 1.1,
+          ease: 'power2.out',
+          onUpdate: function () {
+            el.textContent = Math.round(state.v);
+          }
+        });
+      }
+
+      var counters = Array.prototype.slice.call(document.querySelectorAll('[data-cfp-count]'));
+      if ('IntersectionObserver' in window && counters.length) {
+        var cntObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              animateCount(entry.target);
+              cntObserver.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.4 });
+        counters.forEach(function (c) { cntObserver.observe(c); });
+      }
+
+      /* ---------- 9. GSAP Motion Enhancements (Non-blocking) ---------- */
+
+      (function () {
+        'use strict';
+
+        var life = document.querySelector('.cfp-life');
+
+        if (!life) return;
+
+        var reduceMotion = window.matchMedia(
+          '(prefers-reduced-motion: reduce)'
+        ).matches;
+
+        // GSAP or ScrollTrigger unavailable
+        if (
+          !window.gsap ||
+          !window.ScrollTrigger ||
+          reduceMotion
+        ) {
+          life.style.setProperty('--cfp-p', '1');
+          return;
+        }
+
+        var gsap = window.gsap;
+        var ScrollTrigger = window.ScrollTrigger;
+
+        // Register ScrollTrigger
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Heading reveal animation
+        gsap.from('.cfp-hin', {
+          y: 26,
+          opacity: 0,
+          duration: 0.7,
+          stagger: 0.08,
+          ease: 'power3.out',
+          clearProps: 'transform,opacity'
+        });
+
+        // Timeline progress animation
+        ScrollTrigger.create({
+          trigger: life,
+          start: 'top 75%',
+          end: 'bottom 60%',
+          scrub: true,
+
+          onUpdate: function (self) {
+            life.style.setProperty(
+              '--cfp-p',
+              self.progress.toFixed(3)
+            );
+          },
+
+          onRefresh: function (self) {
+            life.style.setProperty(
+              '--cfp-p',
+              self.progress.toFixed(3)
+            );
+          }
+        });
+
+        // Recalculate positions after page layout
+        window.addEventListener('load', function () {
+          ScrollTrigger.refresh();
+        });
+
+      })();
+
+    })();
+
+  </script>
+</body>
+
+</html>
